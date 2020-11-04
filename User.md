@@ -11,6 +11,7 @@ Request body should contain JSON:
     }
 ```
 
+### Response
 | Header        |  Value        |
 | ------------- |:-------------:|
 | Content-Type  | application/json |
@@ -22,6 +23,7 @@ Response body contains User object:
     {
         token: String,
         username: String
+        admin: Boolean
     }
 ```
 
@@ -30,14 +32,23 @@ Response body contains User object:
 
 ## `POST /api/user/register`
 This endpoint lets user register.  
-Request body should contain JSON:
+Request body should contain JSON with atleast fields username, password and email, but can also contain studentNumber and classGroup:
 ```
     {
         username: String,
         password: String,
+        email: String
+    }
+    {
+        username: String,
+        password: String,
+        email: String
+        studentNumber: String,
+        classGroup: String
     }
 ```
 
+### Response
 | Header        |  Value        |
 | ------------- |:-------------:|
 | Content-Type  | application/json |
@@ -50,3 +61,89 @@ Request body should contain JSON:
 `400 Bad Request`: with error messages: "Käyttäjänimi on pakollinen.",  if given field `username` is empty.\
 `400 Bad Request`: with error messages: "Salasana on pakollinen.",  if given field `password` is empty.\
 `400 Bad Request`: with error messages: "Salasanan täytyy olla vähintään 3 merkkiä pitkä.",  if given field `password` is less than 3 characters long.\
+`400 Bad Request`: with error messages: "Vuosikurssin tule alkaa merkeillä 'C-'.",  if given field `classGroup` does not start with 'C-'.\
+`400 Bad Request`: with error messages: "Sähköpostiosoite on pakollinen.",  if given field `email` is empty.\
+`400 Bad Request`: with error messages: "Sähköpostiosoite on virheellinen.",  if given field `email` is not valid email address.
+
+## `GET /api/user`
+This endpoint return a list of users excluding one fetching them.  
+
+### Response
+| Header        |  Value        |
+| ------------- |:-------------:|
+| Content-Type  | application/json |
+| Status Code | 200 OK|
+
+Response body contains array of User objects:
+```
+    [{
+        username: String,
+        admin: Boolean,
+        email: String
+        studentNumber: String,
+        classGroup: String
+    }]
+```
+
+### Errors
+`401 Unauthorized`: with error message: "token missing or invalid" if current user is unauthorized.
+
+## `DELETE /api/user/:id`
+This endpoint lets teacher (admin role) to remove User object and retuns a empty body.
+
+### Response
+| Header        |  Value        |
+| ------------- |:-------------:|
+| Content-Type  | application/json |
+| Status Code | 204 OK|
+
+### Errors
+`401 Unauthorized`: with error message: "token missing or invalid" if current user is unauthorized.
+
+## `PUT /api/user/:id/promote`
+This endpoint lets teacher (admin role) to promote user to admin and retuns promoted User object.
+
+### Response
+| Header        |  Value        |
+| ------------- |:-------------:|
+| Content-Type  | application/json |
+| Status Code | 204 OK|
+
+Response body contains User object:
+```
+    {
+        username: String,
+        admin: Boolean,
+        email: String
+        studentNumber: String,
+        classGroup: String
+    }
+```
+
+### Errors
+`401 Unauthorized`: with error message: "token missing or invalid" if current user is unauthorized.\
+`400 Bad Request`: with error message: "Annettua käyttäjää ei löydy tietokannasta." if promoted user does not exist.
+
+## `PUT /api/user/:id/demote`
+This endpoint lets teacher (admin role) to demote admin to user and retuns demoted User object.
+
+### Response
+| Header        |  Value        |
+| ------------- |:-------------:|
+| Content-Type  | application/json |
+| Status Code | 204 OK|
+
+Response body contains User object:
+```
+    {
+        username: String,
+        admin: Boolean,
+        email: String
+        studentNumber: String,
+        classGroup: String
+    }
+```
+
+### Errors
+`401 Unauthorized`: with error message: "token missing or invalid" if current user is unauthorized.\
+`400 Bad Request`: with error message: "Annettua käyttäjää ei löydy tietokannasta." if demoted user does not exist.
