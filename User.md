@@ -89,7 +89,7 @@ Response body contains array of User objects:
 `401 Unauthorized`: with error message: "token missing or invalid" if current user is unauthorized.
 
 ## `DELETE /api/user/:id`
-This endpoint lets teacher (admin role) to remove User object and retuns a empty body.
+This endpoint lets teacher (admin role) or user itself to remove User object and retuns a empty body.
 
 ### Response
 | Header        |  Value        |
