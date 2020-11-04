@@ -107,7 +107,7 @@ This endpoint lets teacher (admin role) to promote user to admin and retuns prom
 | Header        |  Value        |
 | ------------- |:-------------:|
 | Content-Type  | application/json |
-| Status Code | 204 OK|
+| Status Code | 200 OK|
 
 Response body contains User object:
 ```
@@ -131,7 +131,7 @@ This endpoint lets teacher (admin role) to demote admin to user and retuns demot
 | Header        |  Value        |
 | ------------- |:-------------:|
 | Content-Type  | application/json |
-| Status Code | 204 OK|
+| Status Code | 200 OK|
 
 Response body contains User object:
 ```
