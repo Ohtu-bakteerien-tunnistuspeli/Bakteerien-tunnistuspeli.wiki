@@ -28,7 +28,7 @@ Response body contains User object:
 ```
 
 ### Errors
-`400 Bad Request` with error message `Invalid username or password`: if given username and password combination does not exist. 
+`400 Bad Request` with error message "Invalid username or password": if given username and password combination does not exist. 
 
 ## `POST /api/user/register`
 This endpoint lets user register.  
