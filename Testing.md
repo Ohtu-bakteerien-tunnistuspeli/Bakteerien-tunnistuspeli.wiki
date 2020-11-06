@@ -1,5 +1,7 @@
 # Testing
 
+Testing of this application has been done with unit and end-to-end tests. In addition, testing has been carried out manually, by navigating the web page and actively trying to find bugs.
+
 ### Unit tests
 
 Unit testing is done using jest. Unit tests are mostly written for back end functionality.
