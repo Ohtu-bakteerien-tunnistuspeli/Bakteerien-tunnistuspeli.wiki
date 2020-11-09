@@ -61,9 +61,10 @@ Request body should contain JSON with atleast fields username, password and emai
 `400 Bad Request`: with error messages: "Käyttäjänimi on pakollinen.",  if given field `username` is empty.\
 `400 Bad Request`: with error messages: "Salasana on pakollinen.",  if given field `password` is empty.\
 `400 Bad Request`: with error messages: "Salasanan täytyy olla vähintään 3 merkkiä pitkä.",  if given field `password` is less than 3 characters long.\
-`400 Bad Request`: with error messages: "Vuosikurssin tule alkaa merkeillä 'C-'.",  if given field `classGroup` does not start with 'C-'.\
+`400 Bad Request`: with error messages: "Vuosikurssin tule alkaa merkeillä 'C-' ja loppua lukuun.",  if given field `classGroup` does not start with 'C-' and end  with number.\
 `400 Bad Request`: with error messages: "Sähköpostiosoite on pakollinen.",  if given field `email` is empty.\
-`400 Bad Request`: with error messages: "Sähköpostiosoite on virheellinen.",  if given field `email` is not valid email address.
+`400 Bad Request`: with error messages: "Sähköpostiosoite on virheellinen.",  if given field `email` is not valid email address.\
+`400 Bad Request`: with error messages: "Opiskelijanumeron tulee  olla luku.",  if given field `studentNumber` is not number.
 
 ## `GET /api/user`
 This endpoint return a list of users excluding one fetching them.  
