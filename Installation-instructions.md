@@ -161,7 +161,7 @@ services:
     ```
     server {
             listen 80;
-	    listen [::]:80;
+            listen [::]:80;
 
             server_name <your_domain_name_here>;
 
