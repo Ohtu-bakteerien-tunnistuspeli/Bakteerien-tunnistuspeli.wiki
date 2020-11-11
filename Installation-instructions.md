@@ -46,7 +46,7 @@ While in development mode, the application uses an in-memory MongoDB server as t
 
 | Command | Description |
 | ----------- | ----------- |
-| `npm start` | Starts frontend on port 3000 |
+| `npm start` | Starts frontend on port 3000. Requires backend to be running in development mode on port 3001. |
 | `npm run lint` | Checks the frontend for lint errors |
 | `npm run cypress:open` | Runs cypress tests in a window. Requires backend to be running. |
 | `npm run test:e2e` | Runs cypress tests in terminal. Requires backend to be running. |
