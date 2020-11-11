@@ -60,11 +60,8 @@ While in development mode, the application uses an in-memory MongoDB server as t
 | `npm start` | Starts backend in production mode on port 3001. Requires a frontend build and MongoDB. |
 | `npm run dev` | Starts backend in development mode (with nodemon) on port 3001 |
 | `npm test` | Runs backend unit/integration tests in terminal |
-| `npm run test-githubactions` | ? |
 | `npm run build:ui` | Builds the frontend and moves it to a build folder within the backend folder. |
 | `npm run lint` | Checks the backend for lint errors |
-| `npm run start:test` | Starts backend in test mode on port 3001 |
-| `npm run start:testServer` | ? |
 
 
 ## Deployment & production
@@ -132,7 +129,7 @@ services:
     ```
     server {
             listen 443 ssl;
-		    listen [::]:443 ssl;
+            listen [::]:443 ssl;
 
             server_name <your_domain_name_here>;
 
@@ -164,7 +161,7 @@ services:
     ```
     server {
             listen 80;
-		    listen [::]:80;
+	    listen [::]:80;
 
             server_name <your_domain_name_here>;
 
@@ -187,7 +184,7 @@ services:
     PORT=3001
     SECRET=<your secret string here>
     IMAGEURL=<relative path to a folder you want the app to save images to>
-    MONGODB_URI=mongodb://mongo:27017/<database_name>
+    MONGODB_URI=mongodb://localhost:27017/<database_name>
     ```
 
     These environment variables are similar to the ones in the development instructions, but in production mode, a MongoDB URI is required.
