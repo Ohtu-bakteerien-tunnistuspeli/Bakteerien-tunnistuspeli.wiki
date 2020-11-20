@@ -22,7 +22,7 @@ adds bacterium to state.
 
 Components also handle page routing which is mainly done in [App.js](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/blob/master/frontend/src/App.js) using React Router. Components show views related to the current address in address bar. Address can be modified with React Router component Link and Redirect or by using useHistory which is mainly given to state handling layer so its functions can modify address. 
 
-Components also do some data validation in their forms but validation is mainly done in back end which sends error message back if data was invalid. Error messages are given from service layer to state handling layer which changes notification state that is used by component layer to show messages.
+Components validate data in their forms using [Formik](https://formik.org/docs/overview) and [Yup](https://github.com/jquense/yup) together. Formik is used to validate fields and data before the data is sent to server. Structure of the data is determined by Yup which sets up the schema of the data. 
 
 #### [State handling](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/tree/master/frontend/src/reducers) layer  
 State handlig layer stores and modifies state and it consists of multiple reducers that handle designated state. All reducers are combined and given identifier in [store.js](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/blob/master/frontend/src/store.js).  
