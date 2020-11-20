@@ -106,10 +106,15 @@ services:
       - IMAGEURL=images
       - MONGODB_URI=mongodb://mongo:27017/<database_name>
       - VIRTUAL_HOST=app
-      - EMAILUSERNAME=<your-email-address>
+      - EMAILUSERNAME=<your_email_address>
       - EMAILPASSWORD=<your_password>
       - EMAILPORT=<your_email_port>
       - EMAILHOST=<your_email_host>
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "200k"
+        max-file: "10"
     container_name: app
    
   mongo:
@@ -119,6 +124,11 @@ services:
       - <relative_path_to_your_database_folder_on_the_server>:/data/db
     ports:
       - 27017:27017
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "200k"
+        max-file: "10"
     container_name: bacteria_db
 
   web:
@@ -132,6 +142,11 @@ services:
     ports:
       - 80:80
       - 443:443
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "200k"
+        max-file: "10"
     container_name: web
 
 ```
