@@ -21,3 +21,12 @@ The E2E tests test that there is the option to log out of the game. This is done
 
 #### Hints
 Case related hints are tested by checking that the add button for hints is visible in the case list, and then by checking the functionality behind it. The add button is clicked, after which a hint is written for one out of the three tests related to the case. The addition is saved and the hint form is opened again to make sure that the hint can still be found. After this the tests check the game side. The correct case is chosen and then the notification behavior of different tests is observed. It is checked that the added hint is only shown for the test it was added for, and also only when that test is the wrong answer.
+
+### Tests without automation
+Functionality related with images and user getting the email in case of forgotten password, was decided to test without automation.
+
+#### Email in case of forgotten password
+Test were done on staging server. A user clicks the 'forgot password' -link and get redirected to view where to give ones email address and username. These tests made sure that the user with valid combination of username and email address is to send email with instructions how to sign in. Tests were done to situations with invalid combinations of username and email address to make sure, that in those cases no email is send. 
+
+#### Images in case of test form and case form
+ 
