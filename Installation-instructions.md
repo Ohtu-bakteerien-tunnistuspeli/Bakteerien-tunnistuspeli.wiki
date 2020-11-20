@@ -10,13 +10,20 @@ In order to run this project locally, you need to have `git` and `node` installe
 PORT=3001
 SECRET=<your secret string here>
 IMAGEURL=<relative path to a folder you want the app to save images to>
+EMAILUSERNAME=<some.email.address@something>
+EMAILPASSWORD=<Email password, depends on your username>
+EMAILPORT=<Port>
+EMAILHOST=<Email host>
 ```
 
 The environment variable:
 - PORT is used to determine the localhost port where the application's backend will start running on. 
 - SECRET is a string that is used to encrypt the JSON web tokens which are required for user authentication.
 - IMAGEURL is a relative path to a directory where to application will save uploaded images to. E.g. using "images" as the IMAGEURL will create a folder named images within the application's backend folder and all subsequent images will be saved there.
-
+- EMAILUSERNAME
+- EMAILPASSWORD
+- EMAILPORT
+- EMAILHOST
 After creating the appropriate .env file, you need to install the project's dependencies using npm. This is done by first navigating into the application's frontend directory and using the command:
 
 ```npm install```
@@ -99,6 +106,10 @@ services:
       - IMAGEURL=images
       - MONGODB_URI=mongodb://mongo:27017/<database_name>
       - VIRTUAL_HOST=app
+      - EMAILUSERNAME=<your-email-address>
+      - EMAILPASSWORD=<your_password>
+      - EMAILPORT=<your_email_port>
+      - EMAILHOST=<your_email_host>
     container_name: app
    
   mongo:
