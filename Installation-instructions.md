@@ -12,18 +12,19 @@ SECRET=<your secret string here>
 IMAGEURL=<relative path to a folder you want the app to save images to>
 EMAILUSERNAME=<some.email.address@something>
 EMAILPASSWORD=<Email password, depends on your username>
-EMAILPORT=<Port>
 EMAILHOST=<Email host>
+EMAILPORT=<Portnumber>
 ```
 
 The environment variable:
 - PORT is used to determine the localhost port where the application's backend will start running on. 
 - SECRET is a string that is used to encrypt the JSON web tokens which are required for user authentication.
 - IMAGEURL is a relative path to a directory where to application will save uploaded images to. E.g. using "images" as the IMAGEURL will create a folder named images within the application's backend folder and all subsequent images will be saved there.
-- EMAILUSERNAME
-- EMAILPASSWORD
-- EMAILPORT
-- EMAILHOST
+- EMAILUSERNAME is an email address that is used to send a mail in case of forgotten passwords. 
+- EMAILPASSWORD is related to EMAILUSERNAME. In some cases this field can be left empty.
+- EMAILHOST is something similar to smtp.example.com if SMTP transport is used.
+- EMAILPORT depends on EMAILHOST, usually 25, 587 or 465.
+
 After creating the appropriate .env file, you need to install the project's dependencies using npm. This is done by first navigating into the application's frontend directory and using the command:
 
 ```npm install```
@@ -108,7 +109,7 @@ services:
       - VIRTUAL_HOST=app
       - EMAILUSERNAME=<your_email_address>
       - EMAILPASSWORD=<your_password>
-      - EMAILPORT=<your_email_port>
+      - EMAILPORT=<port_for_email_host>
       - EMAILHOST=<your_email_host>
     logging:
       driver: "json-file"
@@ -211,6 +212,10 @@ services:
     SECRET=<your secret string here>
     IMAGEURL=<relative path to a folder you want the app to save images to>
     MONGODB_URI=mongodb://localhost:27017/<database_name>
+    EMAILUSERNAME=<some.email.address@something>
+    EMAILPASSWORD=<Email password, depends on your username>
+    EMAILHOST=<Email host>
+    EMAILPORT=<Portnumber>
     ```
 
     These environment variables are similar to the ones in the development instructions, but in production mode, a MongoDB URI is required.
