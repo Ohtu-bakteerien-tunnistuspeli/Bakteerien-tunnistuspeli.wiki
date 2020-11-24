@@ -10,10 +10,10 @@ In order to run this project locally, you need to have `git` and `node` installe
 PORT=3001
 SECRET=<your secret string here>
 IMAGEURL=<relative path to a folder you want the app to save images to>
-EMAILUSERNAME=<some.email.address@something>
-EMAILPASSWORD=<Email password, depends on your username>
-EMAILHOST=<Email host>
-EMAILPORT=<Portnumber>
+EMAILUSERNAME=<address that will be used to send emails from the application>
+EMAILPASSWORD=<password for the aforementioned address>
+EMAILHOST=<hostname for nodemailer to connect to>
+EMAILPORT=<port for nodemailer to connect to>
 ```
 
 The environment variable:
@@ -21,9 +21,9 @@ The environment variable:
 - SECRET is a string that is used to encrypt the JSON web tokens which are required for user authentication.
 - IMAGEURL is a relative path to a directory where to application will save uploaded images to. E.g. using "images" as the IMAGEURL will create a folder named images within the application's backend folder and all subsequent images will be saved there.
 - EMAILUSERNAME is an email address that is used to send a mail in case of forgotten passwords. 
-- EMAILPASSWORD is related to EMAILUSERNAME. In some cases this field can be left empty.
-- EMAILHOST is something similar to smtp.example.com if SMTP transport is used.
-- EMAILPORT depends on EMAILHOST, usually 25, 587 or 465.
+- EMAILPASSWORD is related to EMAILUSERNAME. In some cases this variable can be left empty.
+- EMAILHOST can be something similar to smtp.example.com if SMTP transport is used.
+- EMAILPORT is the port that nodemailer connects to. Nodemailer uses 465 if the connection is secure (TLS). Otherwise 587 or 25 can be used.
 
 After creating the appropriate .env file, you need to install the project's dependencies using npm. This is done by first navigating into the application's frontend directory and using the command:
 
@@ -107,10 +107,10 @@ services:
       - IMAGEURL=images
       - MONGODB_URI=mongodb://mongo:27017/<database_name>
       - VIRTUAL_HOST=app
-      - EMAILUSERNAME=<your_email_address>
-      - EMAILPASSWORD=<your_password>
-      - EMAILPORT=<port_for_email_host>
-      - EMAILHOST=<your_email_host>
+      - EMAILUSERNAME=<email_address>
+      - EMAILPASSWORD=<email_password>
+      - EMAILPORT=<email_host_port>
+      - EMAILHOST=<email_host_name>
     logging:
       driver: "json-file"
       options:
@@ -212,10 +212,10 @@ services:
     SECRET=<your secret string here>
     IMAGEURL=<relative path to a folder you want the app to save images to>
     MONGODB_URI=mongodb://localhost:27017/<database_name>
-    EMAILUSERNAME=<some.email.address@something>
-    EMAILPASSWORD=<Email password, depends on your username>
-    EMAILHOST=<Email host>
-    EMAILPORT=<Portnumber>
+    EMAILUSERNAME=<address that will be used to send emails>
+    EMAILPASSWORD=<password for the aforementioned address>
+    EMAILHOST=<hostname for nodemailer to connect to>
+    EMAILPORT=<port for nodemailer to connect to>
     ```
 
     These environment variables are similar to the ones in the development instructions, but in production mode, a MongoDB URI is required.
