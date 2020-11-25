@@ -28,9 +28,7 @@ Functionality related with images and user getting the email in case of forgotte
 #### Email in case of forgotten password
 Test were done on staging server. A user clicks the 'forgot password' -link and get redirected to view where to give ones email address and username. These tests made sure that the user with valid combination of username and email address is to send email with instructions how to sign in. Tests were done to situations with invalid combinations of username and email address to make sure, that in those cases no email is send. These tests made sure that one-time password can be used just once during the 15 minutes period. Tests checked also that after 15 minutes period unused one-time password does not work anymore.
 
-#### Images: test form
+#### Images: test form and case form 
 Test documentation can be found [here](https://docs.google.com/spreadsheets/d/17UaVTBy6bJvtqDPHxOM7iIEG_N-q4B4PCXu2LgLAyhY/edit?usp=sharing).
 The purpose of these tests were to make sure that adding, changing and removing the images works as wanted. We wanted to be sure that only images that are in use are saved to the server and unused images are removed.
-
-#### Images: case form
  
