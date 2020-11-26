@@ -22,8 +22,12 @@ Response body contains User object:
 ```
     {
         token: String,
-        username: String
-        admin: Boolean
+        id: String,
+        username: String,
+        admin: Boolean,
+        email: String,
+        studentNumber: String,
+        classGroup: String
     }
 ```
 
