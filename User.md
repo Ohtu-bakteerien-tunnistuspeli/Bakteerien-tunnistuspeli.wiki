@@ -227,4 +227,4 @@ Response body contains success message:
 
 ### Errors
 `400 Bad request` with error message "Sähköpostia ei voitu lähettää."\
-`400 Bad request` with error message "Käyttäjää ei löytynyt tai sähköposti on väärä."\
+`400 Bad request` with error message "Käyttäjää ei löytynyt tai sähköposti on väärä."
