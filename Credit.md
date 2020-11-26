@@ -43,4 +43,4 @@ Request body is array of ids of credits that are to be deleted:
 Response body is empty.
 
 ### Errors
-`401 Unauthorized`: with error message: "token missing or invalid" if current user is unauthorized.\
+`401 Unauthorized`: with error message: "token missing or invalid" if current user is unauthorized.
