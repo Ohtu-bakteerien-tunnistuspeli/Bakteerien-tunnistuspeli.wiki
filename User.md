@@ -150,6 +150,7 @@ Response body contains User object:
 ### Errors
 `401 Unauthorized`: with error message: "token missing or invalid" if current user is unauthorized.\
 `400 Bad Request`: with error message: "Annettua käyttäjää ei löydy tietokannasta." if demoted user does not exist.
+
 ## `PUT api/user`
 This endpoint lets user change his information
 Request body should contain JSON with atleast field password but can also contain newUsername, newPassword, newEmail, newStudentNumber and newClassGroup.
@@ -168,6 +169,7 @@ Request body should contain JSON with atleast field password but can also contai
 | ------------- |:-------------:|
 | Content-Type  | application/json |
 | Status Code | 200 OK|
+
 Response body contains User object:
 ```
 {
