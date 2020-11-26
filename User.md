@@ -186,15 +186,15 @@ Response body contains User object:
 }
 ```
 ### Errors
-`401 Unauthorized`: with error message: "token missing or invalid" if current user is unauthorized.
+`401 Unauthorized`: with error message: "token missing or invalid" if current user is unauthorized.\
 `400 Bad Request`: with error messages: "Käyttäjänimen tulee olla uniikki.": if given username of the new user is not unique.\  
 `400 Bad Request`: with error messages: "Käyttäjänimen tulee olla enintään 100 merkkiä pitkä.",  if given field `username` is more than 100 characters long.\
 `400 Bad Request`: with error messages: "Käyttäjänimi on pakollinen.",  if given field `username` is empty.\
 `400 Bad Request`: with error messages: "Salasana on pakollinen.",  if given field `password` is empty.\
 `400 Bad Request`: with error messages: "Salasanan täytyy olla vähintään 10 merkkiä pitkä.",  if given field `password` is less than 10 characters long.\
 `400 Bad Request`: with error messages: "Salasanan täytyy olla enintään 100 merkkiä pitkä.",  if given field `password` is more than 100 characters long.\
-`400 Bad Request`: with error messages: "Salasana on liian heikko. Paranna salasanasi turvallisuutta.", if given field `password` is too weak. The weakness of the password is determined by [dropbox/zxcvbn](https://github.com/dropbox/zxcvbn). Error occures when score of the password is lower than two.
-`400 Bad Request`: with error messages: "Salasana ei voi olla sama kuin muut syötetyt kentät.", if given field `password` is same as any of the other fields.
+`400 Bad Request`: with error messages: "Salasana on liian heikko. Paranna salasanasi turvallisuutta.", if given field `password` is too weak. The weakness of the password is determined by [dropbox/zxcvbn](https://github.com/dropbox/zxcvbn). Error occures when score of the password is lower than two.\
+`400 Bad Request`: with error messages: "Salasana ei voi olla sama kuin muut syötetyt kentät.", if given field `password` is same as any of the other fields.\
 `400 Bad Request`: with error messages: "Vuosikurssin tule alkaa merkeillä 'C-' ja loppua lukuun.",  if given field `classGroup` does not start with 'C-' and end  with number.\
 `400 Bad Request`: with error messages: "Sähköpostiosoite on pakollinen.",  if given field `email` is empty.\
 `400 Bad Request`: with error messages: "Sähköpostiosoite on virheellinen.",  if given field `email` is not valid email address.\
