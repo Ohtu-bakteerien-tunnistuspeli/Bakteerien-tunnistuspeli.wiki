@@ -199,3 +199,32 @@ Response body contains User object:
 `400 Bad Request`: with error messages: "Sähköpostiosoite on pakollinen.",  if given field `email` is empty.\
 `400 Bad Request`: with error messages: "Sähköpostiosoite on virheellinen.",  if given field `email` is not valid email address.\
 `400 Bad Request`: with error messages: "Opiskelijanumeron tulee  olla luku.",  if given field `studentNumber` is not number.
+
+## `POST /api/user/singleusepassword`
+
+This endpoint sends user a single use password as email.\
+Request body should contain JSON:
+```
+{
+    username: String,
+    email: String
+}
+```
+
+### Response
+| Header        |  Value        |
+| ------------- |:-------------:|
+| Content-Type  | application/json |
+| Status Code | 200 OK|
+
+Response body contains success message:
+
+```
+{
+    message: String
+}
+```
+
+### Errors
+`400 Bad request` with error message "Sähköpostia ei voitu lähettää."\
+`400 Bad request` with error message "Käyttäjää ei löytynyt tai sähköposti on väärä."\
