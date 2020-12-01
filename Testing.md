@@ -26,7 +26,7 @@ Case related hints are tested by checking that the add button for hints is visib
 Functionality related with images and user getting the email in case of forgotten password, was decided to test without automation.
 
 #### Email in case of forgotten password
-Test were done on staging server. A user clicks the 'forgot password' -link and get redirected to view where to give ones email address and username. These tests made sure that the user with valid combination of username and email address is to send email with instructions how to sign in. Tests were done to situations with invalid combinations of username and email address to make sure, that in those cases no email is send. These tests made sure that one-time password can be used just once during the 15 minutes period. Tests checked also that after 15 minutes period unused one-time password does not work anymore.
+Test were done on staging server. A user clicks the 'forgot password' -link and get redirected to view where to give ones email address and username. These tests made sure that the user with valid combination of username and email address is to send email with instructions how to sign in. Tests were done to situations with invalid combinations of username and email address to make sure, that in those cases no email is send. These tests made sure that temporary password can be used during the 15 minutes period. Tests checked also that after 15 minutes period password does not work anymore.
 
 #### Images: test form and case form 
 Test documentation can be found [here](https://docs.google.com/spreadsheets/d/17UaVTBy6bJvtqDPHxOM7iIEG_N-q4B4PCXu2LgLAyhY/edit?usp=sharing).
