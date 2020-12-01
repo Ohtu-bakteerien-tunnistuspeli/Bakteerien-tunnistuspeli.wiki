@@ -200,9 +200,9 @@ Response body contains User object:
 `400 Bad Request`: with error messages: "Sähköpostiosoite on virheellinen.",  if given field `email` is not valid email address.\
 `400 Bad Request`: with error messages: "Opiskelijanumeron tulee  olla luku.",  if given field `studentNumber` is not number.
 
-## `POST /api/user/singleusepassword`
+## `POST /api/user/temporarypassword`
 
-This endpoint sends user a single use password as email.\
+This endpoint sends user a temporary password as email.\
 Request body should contain JSON:
 ```
 {
