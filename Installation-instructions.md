@@ -33,6 +33,10 @@ after which you need to navigate back to the backend directory and use the same 
 
 ```npm install```
 
+Before or after intall, you need to take language library into use by navigating to backend or frontend directory and running command:
+
+```npm run library```
+
 In order to use the application locally you should have two terminal windows open, one of which will be running the frontend while the other has the backend running in the background. In the terminal where you want to start the backend, navigate to the backend folder and use the command:
 
 ```npm run dev```
@@ -58,6 +62,7 @@ While in development mode, the application uses an in-memory MongoDB server as t
 | `npm run lint` | Checks the frontend for lint errors |
 | `npm run cypress:open` | Runs cypress tests in a window. Requires backend to be running. |
 | `npm run test:e2e` | Runs cypress tests in terminal. Requires backend to be running. |
+| `npm run library` | Copies lib folder from root to backend and frontend. |
 
 
 #### Backend:
@@ -70,6 +75,7 @@ While in development mode, the application uses an in-memory MongoDB server as t
 | `npm test` | Runs backend unit/integration tests in terminal |
 | `npm run build:ui` | Builds the frontend and moves it to a build folder within the backend folder. |
 | `npm run lint` | Checks the backend for lint errors |
+| `npm run library` | Copies lib folder from root to backend and frontend. |
 
 
 ## Deployment & production
@@ -220,12 +226,17 @@ services:
 
     These environment variables are similar to the ones in the development instructions, but in production mode, a MongoDB URI is required.
 
-6. Inside the backend directory, run the command:
+6. Inside backend or frontend directory, run command:
+
+    ```npm run library```
+    which takes language library into use.
+
+7. Inside the backend directory, run the command:
 
     ```npm run build:ui```
     which creates a minified version of the frontend in the backend's build directory.
 
-7. While still inside the backend directory, create a file called *app.json* with the following contents:
+8. While still inside the backend directory, create a file called *app.json* with the following contents:
     ```
     {
       "name": "<process_name>",
@@ -236,8 +247,8 @@ services:
     }
     ```
 
-8. Start the application process in the background using the pm2 command:
+9. Start the application process in the background using the pm2 command:
 
     ```pm2 start <process_name>```
 
-9. For automatic deployment, you can set up a webhook, that executes some sort of deployment script on the server when it receives a request.
+10. For automatic deployment, you can set up a webhook, that executes some sort of deployment script on the server when it receives a request.
