@@ -62,7 +62,7 @@ While in development mode, the application uses an in-memory MongoDB server as t
 | `npm run lint` | Checks the frontend for lint errors |
 | `npm run cypress:open` | Runs cypress tests in a window. Requires backend to be running. |
 | `npm run test:e2e` | Runs cypress tests in terminal. Requires backend to be running. |
-| `npm run library` | Copies lib folder from root to backend and frontend. |
+| `npm run library` | Copies [lib](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/tree/master/lib) folder from root to backend and frontend, so language library can be used. |
 
 
 #### Backend:
@@ -75,7 +75,7 @@ While in development mode, the application uses an in-memory MongoDB server as t
 | `npm test` | Runs backend unit/integration tests in terminal |
 | `npm run build:ui` | Builds the frontend and moves it to a build folder within the backend folder. |
 | `npm run lint` | Checks the backend for lint errors |
-| `npm run library` | Copies lib folder from root to backend and frontend. |
+| `npm run library` | Copies [lib](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/tree/master/lib) folder from root to backend and frontend, so language library can be used. |
 
 
 ## Deployment & production
@@ -84,7 +84,7 @@ There are of course various ways to deploy the application to production. Here a
 
 ### Using docker
 
-1. Build the app image (preferably) locally from a Dockerfile. The project's repository already has a Dockerfile which can be used to build the image by using the command:
+1. Build the app image (preferably) locally from a Dockerfile. The project's repository already has a [Dockerfile](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/blob/master/Dockerfile) which can be used to build the image by using the command:
 
     ```docker build -t <username/repositoryname> .```
 
