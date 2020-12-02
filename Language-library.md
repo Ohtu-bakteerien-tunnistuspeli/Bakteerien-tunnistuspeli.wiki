@@ -1,7 +1,7 @@
 # Implementation
 Language library is made into [lib](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/tree/master/lib) directory where there are two .json files that contain translations. 
 
-Jsons contain translations in ```identifier: "translation"``` form where translation can be modified freely but identifier should not be changed. Most of the translations are presented as raw text but those containing tags like \<p>\</p>, \<span>\</span>, \<h1>\</h1>, etc. are shown as html. Altought they are shown as html, script tags cannot be used for safety. Validation also contains numbers, which should not be changed to text.
+Jsons contain translations in ```identifier: "translation"``` form where translation can be modified freely but identifier should not be changed. Most of the translations are presented as raw text but those containing tags like \<p>\</p>, \<span>\</span>, \<h1>\</h1>, etc. are shown as html. Altought they are shown as html, script tags cannot be used for safety. Validation also contains numbers, which should not be changed to text. Note that line breaks cannot be used in json, so everything has to be on same line, though html is still shown as it should, some tags making line breaks.
 
 Language library is taken into use by running command ```npm run library``` in backend or frontend directory, which then copies lib directory to both of these directories. Thus changes should be made into jsons in lib directory outside frontend and backend directories and then run the command.
 
