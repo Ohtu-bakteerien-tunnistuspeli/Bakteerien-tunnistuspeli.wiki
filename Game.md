@@ -67,7 +67,7 @@ Request body contains JSON with key tests that has array of test ids:
 }
 ```  
 
-Response body contains JSON that always has key correct that tells if given tests were correct answer and if they were correct it also has key requiredDone that tells if all required tests are done, allDone that tells if all tests are done and testName that has the name of the latest test and imageUrl that has the url of the latest test's result image:  
+If request body tests array is not empty response body contains JSON that always has key correct that tells if given tests were correct answer and if they were correct it also has key requiredDone that tells if all required tests are done, allDone that tells if all tests are done and testName that has the name of the latest test and imageUrl that has the url of the latest test's result image. If request body tests array is empty response body contains JSON that has keys requiredDone that tells if all required tests are done and allDone that tells if all tests are done:  
 ```
 {
 	correct: false
@@ -79,7 +79,11 @@ Response body contains JSON that always has key correct that tells if given test
 	testName: String,
 	imageUrl: String
 }
-```    
+{
+	allDone: Boolean,
+	testName: String,
+}
+```
 ### Errors
 `400 Bad Request`: if case with given id is not found.\
 `401 Unauthorized`: with error message: "token missing or invalid" if current user is unauthorized. 
