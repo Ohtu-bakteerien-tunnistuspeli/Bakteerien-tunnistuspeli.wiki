@@ -1,5 +1,7 @@
 # Bakteerien tunnistuspelin käyttöohje
 
+[Unohtuneet salasanat](### Unohtuneen salasanan palautus)
+
 Peliä pääset pelaamaan osoitteessa [https://bakteeripeli.it.helsinki.fi/](https://bakteeripeli.it.helsinki.fi/). Jotta peliä voi pelata, pitää sovellukseen ensin rekisteröityä.
 
 ## Rekisteröityminen
