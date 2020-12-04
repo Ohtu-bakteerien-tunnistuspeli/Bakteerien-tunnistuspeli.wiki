@@ -1,9 +1,15 @@
 # Bakteerien tunnistuspelin käyttöohje
 
-Rekistöityminen
+Peliä pääset pelaamaan osoitteessa [https://bakteeripeli.it.helsinki.fi/](https://bakteeripeli.it.helsinki.fi/). Jotta peliä voi pelata, pitää sovellukseen ensin rekisteröityä.
 
-Kirjautuminen
+## Rekisteröityminen
 
-Opiskelijan näkymä
+Peliin voit rekisteröityä klikkaamalla 'Rekisteröidy'-painiketta pelin etusivulla.
 
-Opettajan näkymä
+**kuva etusivusta, jossa näkyy rekisteröitymis painike**
+
+## Kirjautuminen
+
+## Opiskelijan näkymä
+
+## Opettajan näkymä
