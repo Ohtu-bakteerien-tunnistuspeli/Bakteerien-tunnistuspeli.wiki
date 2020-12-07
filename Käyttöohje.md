@@ -1,5 +1,3 @@
-# Bakteerien tunnistuspelin käyttöohje
-
 Sisällysluettelo
 
 * [Rekisteröityminen](#rekisteroityminen)
@@ -8,6 +6,8 @@ Sisällysluettelo
     * [Sähköpostin virheilmoitukset](#sahkopostin-virheilmoitukset)
     * [Opiskelijanumeron virheilmoitukset](#opiskelijanumeron-virheilmoitukset)
     * [Salasanan virheilmoitukset](#salasanan-virheilmoitukset)
+
+# Bakteerien tunnistuspelin käyttöohje
 
 Peliä pääset pelaamaan osoitteessa [https://bakteeripeli.it.helsinki.fi/](https://bakteeripeli.it.helsinki.fi/). Jotta peliä voi pelata, pitää sovellukseen ensin rekisteröityä.
 
