@@ -88,29 +88,69 @@ Turvallinen vaihtoehto salasanalle, on esimerkiksi selaimen generoima salasana, 
 
 ## Kirjautuminen
 
-Kirjoita kenttiin käyttäjä
+Kirjautumista varten tarvitset käyttäjänimesi ja salasanan.
 
-### Unohtuneen salasanan palautus
+**kuva kirjautumislomakkeesta**
 
-Käyttäjä voi palauttaa salasanansa klikkaamalla linkkiä kirjautumissivulta [tätä linkkiä](https://bakteeripeli.it.helsinki.fi/valiaikainenSalasana).
+Kirjoitra käyttäjänimesi ja salasanansi kirjautumislomakkeeseen. Tämä jälkeen klikkaa 'Kirjaudu'-painiketta. Jos et muista salasanaasi, niin klikkaa 'Kirjaudu'-painikkeen vieressä olevaa linkkiä.
+
+## Unohtuneen salasanan palautus
+
+Käyttäjä voi palauttaa salasanansa klikkaamalla linkkiä kirjautumissivulta 'Kirjaudu'-painikkeen vieressä. Voit palauttaa salasanan myös klikkaamalla [tätä linkkiä](https://bakteeripeli.it.helsinki.fi/valiaikainenSalasana).
 
 **kuva kohdasta, josta voi vaihtaa salasanan **
 
 Tarvitset salasanan vaihtamista varten **käyttäjänimen** sekä **sähköpostiosoitteen**.
 
-**kuva sähköpostin palautuslomakkeesta**
+**kuva salasanan palautuslomakkeesta**
 
-Jos et muista käyttäjätunnusta laita sähköpostiviesti kurssia järjestävälle opettajalle, jotta saat käyttäjätunnuksen tietoosi.
+Jos et muista käyttäjätunnusta laita sähköpostiviesti kurssin vastuu opettajalle, jotta saat käyttäjätunnuksen tietoosi.
 
-Sähköpostilla saat salasanan, joka on voimassa 15 minuuttia. Kirjaudu tällä salasanalla sisään ja vaihda salasanasi profiilistasi.
+Saat käyttäjätiliisi yhdistettyyn sähköpostiosoitteeseen väliaikaisen salasanan, joka on voimassa 15 minuuttia. Kirjaudu tällä salasanalla sisään ja vaihda salasanasi profiilistasi. Katso lisätietoa kohdasta [Salasanan vaihtaminen profiilissa]()
 
-## Opiskelijan näkymä
+## Profiili
 
-### Opiskelija profiili
+Näet profiili tietosi klikkaamalla käyttäjänimeäsi, joka näkyy sivun ylälaidassa.
 
-### Pelin pelaaminen
+**kuva, jossa näkyy käyttähjän nimi sekä se mistä profiili sivun saa auki.**
 
-## Opettajan näkymä
+Profiili sivulla näkyy käyttäjätunnus, opiskelijanumero, sähköposti ja vuosikurssi. Lisäksi profiili sivulla näkyy kaikki suoritukset, jotka olet pelannut läpi onnistuneesti.
+
+### Käyttäjätilin poistaminen profiilisivulla
+
+Käyttäjätilin voi poistaa profiilisivulla klikkaamalla 'Poista käyttäjätunnus'-painiketta. Painiketta klikkaamalla avautuu ikkuna, johon sinun tulee syöttää salasanasi ja klikata 'Poista käyttäjätunnus'-painiketta.
+
+Tämän jälkeen käyttäjätilisi on poistettu ja sinut ohjataan pelin etusivulle. Tietosi poistuu järjestelmästä XXX ajan kuluttua.
+
+### Käyttäjätietojen muokkaaminen profiilisivulla
+
+Kun klikkaat profiilisivulla painiketta 'Muokkaa käyttäjätietoja' avautuu ikkuna, jossa voit vaihtaa käyttäjätietojasi. Voit vaihtaa minkä tahansa tiedon. Jokaiseen kenttään pätee saman säännöt kuin rekisteröinnissä.
+
+Täytä lopuksi lomakkeen viimeiseen kenttään salasanasi. Klikkaa lopuksi 'Tallenna muutokset'-painiketta. Jos muokkaaminen onnistui, niin näet siitä ilmoituksen.
+
+## Pelin pelaaminen
+
+Valitse sovelluksen etusivulta, minkä pelin haluat pelata. Peli alkaa kun klikkaat haluamaasi peliä.
+
+Peli alkaa näyttämällä anamneesin. Kun olet lukenut anamneesin voit siirtyä seuraavaan vaiheeseen klikkaamalla 'Tutkimukset' välilehteä.
+
+**kuva anamneesiväliolehdestä, jossa näkyy tutkimukset välilehti**
+
+Tutkimukset välilehdeltä ensin aukeaa 'Näytteenotto'. Valitse näyte ja klikkaa 'Ota näyte'-painiketta. Oikean näytteen valittuasi siirryt automaattisesti 'Testejä'-välilehdelle.
+
+'Testejä'-välilehdestä voit valita, mitä testejä teet. Kun valitset oikean testin siirryt automaattisesti 'Tuloksi'-välilehdelle, josta voit nähdä esimerkiksi testiin liittyviä kuvia. Klikkaamalla kuvaa sen saa suuremmaksi.
+
+Valitsemalla uudellen 'Testejä'-välilehden pääset tekemään lisää testejä.
+
+Kun olet tehnyt kaikki pakolliset testit, voit tehdä diagnoosin. Tällöin 'Diagnoosi'-välilehti muuttuu aktiiviseksi. Klikkaamalla 'Diagnoosi'-välilehteä pääset tekemään diagnoosin.
+
+Diagnoosi välilehdellä syötetään bakteerin nimi. Sovellus ehdottaa bakteereita kirjoittamasi perusteella. 
+
+Jos kirjoitit oikean bakteerin, niin näkyviin tulee lopputeksti tai kuva. Lisäksi saat suoritusmerkinnän tehdystä tapauksesta. Voit tarkastella suoritettuja 
+
+
+
+## Opettaja-käyttäjän toiminnot
 
 Opettaja voi erilaisten komponenttien lisäyksen lisäksi tehdä samat toiminnot kuin opiskelija eli hän voi myös pelata pelejä sekä muokata omia tietojaan.
 
