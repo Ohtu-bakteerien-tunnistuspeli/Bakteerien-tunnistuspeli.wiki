@@ -4,14 +4,10 @@ Sisällysluettelo
 
 * [Rekisteröityminen](#rekisteroityminen)
   * [Rekisteröitymisen virheilmoitukset](#rekisteroitymisen-virheilmoiutukset)
-    
-        [Käyttäjänimen virheilmoitukset](#kayttajanimen-virheilmoitukset)
-
-        [Sähköpostin virheilmoitukset](#sahkopostin-virheilmoitukset)
-
-        [Opiskelijanumeron virheilmoitukset](#opiskelijanumeron-virheilmoitukset)
-
-        [Salasanan virheilmoitukset](#salasanan-virheilmoitukset)
+    *[Käyttäjänimen virheilmoitukset](#kayttajanimen-virheilmoitukset)
+    * [Sähköpostin virheilmoitukset](#sahkopostin-virheilmoitukset)
+    * [Opiskelijanumeron virheilmoitukset](#opiskelijanumeron-virheilmoitukset)
+    * [Salasanan virheilmoitukset](#salasanan-virheilmoitukset)
 
 Peliä pääset pelaamaan osoitteessa [https://bakteeripeli.it.helsinki.fi/](https://bakteeripeli.it.helsinki.fi/). Jotta peliä voi pelata, pitää sovellukseen ensin rekisteröityä.
 
