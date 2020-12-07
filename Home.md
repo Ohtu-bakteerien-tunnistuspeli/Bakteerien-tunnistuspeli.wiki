@@ -15,3 +15,4 @@ Documentation of Bakteerien tunnistuspeli
 * [Language library](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/Language-library)
 * [Testing](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/Testing)
 * [User guide](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/User-guide)
+* [Unimplemented features](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/Unimplemented-features)
