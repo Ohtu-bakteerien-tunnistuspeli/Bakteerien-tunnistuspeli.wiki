@@ -1,6 +1,6 @@
 # Bakteerien tunnistuspelin käyttöohje
 
-[Unohtuneet salasanat](#unohtuneen-salasanan-palautus)
+[Unohtuneen salasanan palautus](#unohtuneen-salasanan-palautus)
 
 Peliä pääset pelaamaan osoitteessa [https://bakteeripeli.it.helsinki.fi/](https://bakteeripeli.it.helsinki.fi/). Jotta peliä voi pelata, pitää sovellukseen ensin rekisteröityä.
 
@@ -14,11 +14,20 @@ Rekisteröitymislomakkeessa on kuusi kenttää, joista punaisella tähdellä mer
 
 **kuva rekisteröitymislomakkeesta**
 
-Täytä kentät.
+Täytä kentät tietojesi perusteella. Sovellus kertoo, jos kentät ovat käytetty väärin. Tällöin kenttä muuttuu punaiseksi ja näet virheilmoituksen kentän alapuolella.
 
-Mahdollisten virheilmoitusten selitykset:
+### Mahdollisten virheilmoitusten selitykset:
 
-**kuva esimerkki kirjautumisesta**
+#### Käyttäjänimi:
+
+| Virheilmoitus                                        | Selitys                                                                                                                            |
+|------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| Käyttäjänimen tulee olla vähintään 2 merkkiä pitkä.  | Syötit liian lyhyän käyttäjänimen. Käyttäjänimen tulee olla vähintään 2 merkkiä pitkä.                                             |
+| Käyttäjänimen tulee olla enintään 100 merkkiä pitkä. | Syötit liian pitkän käyttäjänimen. Käyttäjänimen tulee olla makisimissaan 100 merkkiä pitkä.                                       |
+| Käyttäjänimi on pakollinen.                          | Käyttäjänimi kenttä on jätetty tyhjäksi. Käyttäjänimi on pakollinen, joten kenttää ei voi jättää tyhjäksi.                         |
+| Käyttäjänimi tulee olla uniikki.                     | Yrität käyttää käyttäjänimeä, joka on jo käytössä. Voit tehdä käyttäjänimestä uniikin esimerkiksi lisäämällä sen perään numeroita. |
+
+**kuva täytetystä rekisteröitymislomakkeesta**
 
 ## Kirjautuminen
 
