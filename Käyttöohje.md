@@ -2,9 +2,8 @@
 
 Sisällysluettelo
 
-[Rekisteröityminen](#rekisteroityminen)
-
-    [Rekisteröitymisen virheilmoitukset](#rekisteroitymisen-virheilmoiutukset)
+* [Rekisteröityminen](#rekisteroityminen)
+  * [Rekisteröitymisen virheilmoitukset](#rekisteroitymisen-virheilmoiutukset)
     
         [Käyttäjänimen virheilmoitukset](#kayttajanimen-virheilmoitukset)
 
