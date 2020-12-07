@@ -14,11 +14,25 @@ Rekisteröitymislomakkeessa on kuusi kenttää, joista punaisella tähdellä mer
 
 **kuva rekisteröitymislomakkeesta**
 
-Täytä kentät tietojesi perusteella. Sovellus kertoo, jos kentät ovat käytetty väärin. Tällöin kenttä muuttuu punaiseksi ja näet virheilmoituksen kentän alapuolella.
+Täytä kentät tietojesi perusteella. Sovellus kertoo, jos kentät ovat täytetty väärin. Tällöin kenttä muuttuu punaiseksi ja näet virheilmoituksen kentän alapuolella. Katso lisätietoa virheilmoituksista kohdasta [Rekisteröitymisen virheilmoiutukset](#rekistoroitymisen-virheilmoitukset)
 
-### Mahdollisten virheilmoitusten selitykset:
+Kun kaikki kentät ovat täytetty, tutustu sovelluksen käyttöehtoihin ja tietosuojailmoitukseen. Tämän jälkeen klikkaa neliötä hyväksyäksesi käyttöehdot ja tietosuojailmoituksen. **Tämä on pakollista**.
 
-#### Käyttäjänimi:
+**kuva neliöstä tyhjänä ja täytettynä**
+
+Oikein täytetyssä lomakkeessa ei ole näkyvissä punaisia virheviestejä.
+
+**kuva täytetystä rekisteröitymislomakkeesta**
+
+Paina lopuksi 'Rekisteröidy' painiketta. Sovellus ilmoittaa onnistuneesta rekisteröitymisestä.
+
+**kuva onnistuneesta rekisteröitymisestä**
+
+Jos rekisteröityminen ei onnistu sovellus ilmoittaa siitä virheviestillä. Huomasithan hyväksy käyttöehdon ja tietosuojailmoituksen klikkaamalla neliötä?
+
+### Rekisteröitymisen virheilmoitukset
+
+#### Käyttäjänimen virheilmoitukset
 
 | Virheilmoitus                                        | Selitys                                                                                                                            |
 |------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
@@ -27,7 +41,43 @@ Täytä kentät tietojesi perusteella. Sovellus kertoo, jos kentät ovat käytet
 | Käyttäjänimi on pakollinen.                          | Käyttäjänimi kenttä on jätetty tyhjäksi. Käyttäjänimi on pakollinen, joten kenttää ei voi jättää tyhjäksi.                         |
 | Käyttäjänimi tulee olla uniikki.                     | Yrität käyttää käyttäjänimeä, joka on jo käytössä. Voit tehdä käyttäjänimestä uniikin esimerkiksi lisäämällä sen perään numeroita. |
 
-**kuva täytetystä rekisteröitymislomakkeesta**
+#### Sähköpostin virheilmoitukset
+
+| Virheilmoitus                                      | Selitys                                                                                                                                                                                                   |
+|----------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Sähköpostin tulee olla enintään 100 merkkiä pitkä. | Syötit liian pitkän sähköposti osoitteen. Sähköposti osoitteen tylee olla maksimissaan 100 merkkiä pitkä.                                                                                                 |
+| Sähköpostiosoite on pakollinen.                    | Sähköpostikenttä on jätetty tyhjäksi. Sähköposti osoite on pakollinen tieto, joten kenttä täytyy täyttää.                                                                                                 |
+| Sähköpostin tulee olla uniikki.                    | Sähköposti osoitteesi on jo käytössä. Jos olet unohtanut salasanasi, niin voit palauttaa salasani käyttämällä salasanan palauttamis toimintoa. Muussa tapauksessa ota yhteyttä kurssin vastuu opettajaan. |
+| Sähköpostiosoite on virheellinen.                  | Sähköpostin tulee olla muotoa _etuosa@loppuosa.verkkotunnus_, jossa verkkotunnus on esimerkiksi _fi_ tai _com_. Tarkista, että sähköposti osoitteesi on tässä muodossa.                                   |
+
+#### Opiskelijanumeron virheilmoitukset
+
+| Virheilmoitus                                            | Selitys                                                                                     |
+|----------------------------------------------------------|---------------------------------------------------------------------------------------------|
+| Opiskelijanumeron tulee olla enintään 100 merkkiä pitkä. | Syötit liian pitkän opiskelijanumeron. Opiskelijanumeron tulee olla alle 100 merkkiä pitkä. |
+| Opiskelijanumeron tulee  olla luku.                      | Opiskelijanumerossasi on kirjaimia. Opiskelijanumeron tulee sisältää pelkkiä numeroita.     |
+
+#### Vuosikurssin virheilmoitukset
+
+Vuosikurssin tulee olla luku. Jos kentässä on kirjaimia, niin et voi lähettää rekisteröitymislomaketta.
+
+| Virheilmoitus                                | Selitys                                                                                  |
+|----------------------------------------------|------------------------------------------------------------------------------------------|
+| Vuosikurssin tulee olla enintään C-99999999. | Syötit liian pitkän vuosikurssin. Vuosikurssin tulee olla maksimissaan 10 merkkiä pitkä. |
+
+#### Salasanan virheilmoitukset
+
+Salasana kentän alla on indikaattori, joka kertoo, miten turvallinen salasanansi on. Turvallinen salasana on tarpeeksi pitkä. Salasanassa voi käyttää mitä tahansa merkkejä, mutta huomio, että alussa ja lopussa käytetyt välilyönnit poistetaan salasanan tallennuksen yhteydessä.
+
+Turvallinen vaihtoehto salasanalle, on esimerkiksi selaimen generoima salasana, jonka voi tallettaa selaimen muistiin.
+
+| Virheilmoitus                                                | Selitys                                                                                                                                                      |
+|--------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Salasanan täytyy olla vähintään 10 merkkiä pitkä.            | Salasanasi on liian lyhyt. Salasanan tulee olla vähintään 10 merkkiä pitkä.                                                                                  |
+| Salasanan täytyy olla enintään 100 merkkiä pitkä.            | Salasanasi on liian pitkä. Salasanan tulee olla enintään 100 merkkiä pitkä.                                                                                  |
+| Salasana on pakollinen.                                      | Salasana kenttä on jätetty tyhjäksi. Salasana on pakollinen, joten kenttää ei voi jättää tyhjäksi.                                                           |
+| Salasana ei voi olla sama kuin muut syötetyt kentät.         | Yritit syöttää salasanan, joka on kopio jostain muusta käyttäjätiedostasi. Salasana ei voi olla kopio muusta kentästä.                                       |
+| Salasana on liian heikko. Paranna salasanasi turvallisuutta. | Salasanan tulee olla vähintään kohtalainen. Paranna salasanasi turvallisuutta esimerkiksi keksimällä pidempi salasana ja välttämällä toistuvia merkkijonoja. |
 
 ## Kirjautuminen
 
