@@ -14,5 +14,5 @@ Documentation of Bakteerien tunnistuspeli
 * [Installation instructions](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/Installation-instructions)
 * [Language library](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/Language-library)
 * [Testing](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/Testing)
-* [User guide](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/User-guide)
 * [Unimplemented features](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/Unimplemented-features-and-improvement-ideas)
+* [User guide](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/User-guide)
