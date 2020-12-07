@@ -3,7 +3,7 @@ Sisällysluettelo
 * [Rekisteröityminen](#rekisteroityminen)
   * [Rekisteröitymisen virheilmoitukset](#rekisteroitymisen-virheilmoiutukset)
     * [Käyttäjänimen virheilmoitukset](#kayttajanimen-virheilmoitukset)
-    * [Sähköpostin virheilmoitukset](#sahkopostin-virheilmoitukset)
+    * [Sähköpostin virheilmoitukset](#sähkopostin-virheilmoitukset)
     * [Opiskelijanumeron virheilmoitukset](#opiskelijanumeron-virheilmoitukset)
     * [Salasanan virheilmoitukset](#salasanan-virheilmoitukset)
 
