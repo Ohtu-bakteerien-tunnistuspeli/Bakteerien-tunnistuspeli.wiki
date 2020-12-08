@@ -5,7 +5,7 @@
   * [Game API](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/Game)
   * [Test API](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/Test)
   * [User API](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/User)
-* [Continous integration pipeline](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/Continuous-integration-pipeline)
+* [Continuous integration pipeline](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/Continuous-integration-pipeline)
 * [Database](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/Database)
 * [Definition of Done](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/Definition-of-Done)
 * [Front end](https://github.com/Ohtu-bakteerien-tunnistuspeli/Bakteerien-tunnistuspeli/wiki/Frontend)
