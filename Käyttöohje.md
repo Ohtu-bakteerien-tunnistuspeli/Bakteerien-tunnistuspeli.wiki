@@ -243,7 +243,36 @@ Käyttäjä saa oletusvirheviestin, jos hän valitsee tapauksen testit vääräs
 
 ### Testien hallinta
 
+#### Luo uusi testi
 
+Uuden testin luominen tehdään lomakkeella. Testin voi tallentaa klikkaamalla 'Tallenna' luomislomakkeesta.
+
+##### Nimi
+
+Testille annetaan nimi.
+
+| Virheilmoitus                                | Selitys                                                                  |
+|----------------------------------------------|--------------------------------------------------------------------------|
+| Nimen tulee olla vähintään 2 merkkiä pitkä.  | Nimi on liian lyhyt. Nimen tulee olla vähintään 2 merkkiä pitkä.         |
+| Nimen tulee olla enintään 100 merkkiä pitkä. | Nimi on liian pitkä. Nimi voi olla enintään 100 merkkiä pitkä.           |
+| Nimi on pakollinen.                          | Nimi-kenttää ei voi jättää tyhjäksi.                                     |
+| Nimen tulee olla uniikki.                    | Saman niminen testi on jo lisätty. Testejen nimien tulee olla uniikkeja. |
+
+##### Tyyppi
+
+Testin tyyppi on pakollinen valinta. Valitse tyyppi valikosta.
+
+| Virheilmoitus         | Selitys                                    |
+|-----------------------|--------------------------------------------|
+| Tyyppi on pakollinen. | Testin tyyppiä ei voi jättää valitsematta. |
+
+##### Kuvat
+
+Testille voi lisätä kontrollikuvan, positiivisen ja negatiivisen oletus kuvan. Jokaisen kuvan voi vaihtaa valitsemalla uuden kuvan, joka lisätään.
+
+##### Bakteerikohtaiset kuvat
+
+Testille voi lisätä bakteerikohtaisen kuvan. Valitse ensin bakteeri, jolle kuva lisätään. ja tämän jälkeen valitse bakteerikohtainen kuva. Kun olet valinnut kuvan, niin klikkaa 'Tallenna bakteerikohtainen kuva'-painiketta. Voit poistaa bakteerikohtaisen kuvan lisäyksen jälkeen klikkaamalla 'Poista kuva' kuvan vierestä. yhtä bakteeria kohden voi lisätä vain yhden kuvan, joten jos et löydä bakteeria listasta, sille on todennäköisesti jo lisätty kuva tai sitten bakteeria ei ole vielä lisätty sovellukseen.
 
 ### Suoritusten hallinta
 
