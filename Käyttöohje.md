@@ -222,9 +222,10 @@ Näytevaihtoehdon voi poistaa klikkaamalla 'Poista' painiketta näytevaihtoehdon
 
 Testiryhmien hallinnan voi piilottaa. Jos otsikossa lukee 'klikkaa näyttääksesi', niin testiryhmien hallinta on piilotettu. Klikkaa otsikkoa, niin saat testiryhmien hallinnan näkyviin. Testiryhmien hallinnassa on valinta 'Näytä muokkaustoiminnallisuus'. Jos tämä valinta on valittuna, niin muokkaustoiminnallisuus on käytössä. Jos valintaa ei ole valittuna, niin testiryhmiä ei voi muokata.
 
-Uusi testiryhmä luodaan klikkaamalla painiketta 'Aloita uusi testiryhmä'. Testiryhmään saa lisättyä testin klikkaamalla 'Lisää tyhjä testi'. Valitse tyhjälle testille tyhjä testi valikosta ja klikkaa tämän jälkeen 'Lisää testi'. Testin voi valita pakolliseksi valitsemalla 'Pakollinen'-valinnan. Kun testin on lisännyt, sen voi asettaa positiiviseksi valitsemalla 'Positiivinen'-valinnan testin vierestä. Jos testille on vaihtoehtoisia testejä, ne voidaan lisätä valitsemalla valikosta vaihtoehtoinen testi ja klikkaamalla 'Lisää vaihtoehtoinen testi'-painiketta. Yksittäisen testin voi poistaa klikkaamalla testin vierestä 'Poista' painiketta. Uuden testin testiryhmään voi lisätä klikkaamalla 'Lisää tyhjä testi' ja toistamalla testin lisäyksen vaiheet.
+Uusi testiryhmä luodaan klikkaamalla painiketta 'Aloita uusi testiryhmä'. Testiryhmään saa lisättyä testin klikkaamalla 'Lisää tyhjä testi'. Valitse tyhjälle testille tyhjä testi valikosta ja klikkaa tämän jälkeen 'Lisää testi'. Testin voi valita pakolliseksi valitsemalla 'Pakollinen'-valinnan. Kun testin on lisännyt, sen voi asettaa positiiviseksi valitsemalla 'Positiivinen'-valinnan testin vierestä. Jos testille on vaihtoehtoisia testejä, ne voidaan lisätä valitsemalla valikosta vaihtoehtoinen testi ja klikkaamalla 'Lisää vaihtoehtoinen testi'-painiketta. Jos haluamaasi testiä ei löydu valikosta, niin se saattaa olla jo käytössä tapauksessa tai sitä ei olla vielä lisätty testeihin.
 
-Jos haluamaasi testiä ei löydu valikosta, niin se saattaa olla jo käytössä tapauksessa tai sitä ei olla vielä lisätty testeihin.
+Yksittäisen testin voi poistaa klikkaamalla testin vierestä 'Poista' painiketta. Uuden testin testiryhmään voi lisätä klikkaamalla 'Lisää tyhjä testi' ja toistamalla testin lisäyksen vaiheet. Ulompi 'Poista painike poistaa testin ja sen vaihtoehtoiset testit. Uuden testiryhmän voi lisätä klikkaamalla 'Aloita uusi testiryhmä' ja toistamalla vaiheet uudella testiryhmällä.
+
 
 #### Muokkaa tapausta
 
