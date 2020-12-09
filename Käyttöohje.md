@@ -2,10 +2,10 @@ Sisällysluettelo
 
 * [Rekisteröityminen](#user-content-rekisteröityminen)
   * [Rekisteröitymisen virheilmoitukset](#user-content-rekisteröitymisen-virheilmoitukset)
-    * [Käyttäjänimen virheilmoitukset](#kayttajanimen-virheilmoitukset)
-    * [Sähköpostin virheilmoitukset](#sähkopostin-virheilmoitukset)
-    * [Opiskelijanumeron virheilmoitukset](#opiskelijanumeron-virheilmoitukset)
-    * [Salasanan virheilmoitukset](#salasanan-virheilmoitukset)
+    * [Käyttäjänimen virheilmoitukset](#user-content-käyttäjänimen-virheilmoitukset)
+    * [Sähköpostin virheilmoitukset](#user-content-sähkopostin-virheilmoitukset)
+    * [Opiskelijanumeron virheilmoitukset](#user-content-opiskelijanumeron-virheilmoitukset)
+    * [Salasanan virheilmoitukset](#user-content-salasanan-virheilmoitukset)
 
 # Bakteerien tunnistuspelin käyttöohje
 
