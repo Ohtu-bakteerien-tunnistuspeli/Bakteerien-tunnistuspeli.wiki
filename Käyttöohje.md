@@ -1,16 +1,13 @@
 Sisällysluettelo
 
+* [Bakteerien tunnistuspelin käyttöohje](#user-content-bakteerien-tunnistuspelin-käyttöohje)
 * [Rekisteröityminen](#user-content-rekisteröityminen)
   * [Rekisteröitymislomakkeen kentät](#user-content-rekisteröitymislomakkeen-kentät)
-    * [Käyttäjänimi](#user-content-käyttäjänimi)
-    * [Sähköposti](#user-content-sähkoposti)
-    * [Opiskelijanumero](#user-content-opiskelijanumero)
-    * [Salasana](#user-content-salasana)
 * [Kirjautuminen](#user-content-kirjautminen)
 * [Unohtuneen salasanan palautus](#user-content-unohtuneen-salasanan-palautus)
 * [Profiili](#user-content-profiili)
   * [Käyttäjätilin poistaminen profiilisivulla](#user-content-käyttäjätilin-poistaminen-profiilisivulla)
-  * [Käyttäjätietojen muokkaaminen profiilisivulla](#user-content-käyttäjätilin-muokkaaminen-profiilisivulla)
+  * [Käyttäjätietojen muokkaaminen profiilisivulla](#user-content-käyttäjätietojen-muokkaaminen-profiilisivulla)
 * [Pelin pelaaminen](#user-content-pelin-pelaaminen)
 * [Opettaja-käyttäjän toiminnot](#user-content-opettaja-käyttäjän-toiminnot)
   * [Bakteerien hallinta](#user-content-bakteerien-hallinta)
@@ -32,35 +29,25 @@ Sisällysluettelo
 
 Peliä pääset pelaamaan osoitteessa [https://bakteeripeli.it.helsinki.fi/](https://bakteeripeli.it.helsinki.fi/). Jotta peliä voi pelata, pitää sovellukseen ensin rekisteröityä.
 
-## Rekisteröityminen
+# Rekisteröityminen
 
 Peliin voit rekisteröityä klikkaamalla 'Rekisteröidy'-painiketta pelin etusivulla.
 
-**kuva etusivusta, jossa näkyy rekisteröitymis painike**
-
 Rekisteröitymislomakkeessa on kuusi kenttää, joista punaisella tähdellä merkityt ovat pakollisia. 
 
-**kuva rekisteröitymislomakkeesta**
+Täytä kentät tietojesi perusteella. Sovellus kertoo, jos kentät ovat täytetty väärin. Tällöin kenttä muuttuu punaiseksi ja näet virheilmoituksen kentän alapuolella. Katso lisätietoa kentistä kohdasta [Rekisteröitymislomakkeen kentät](#user-content-rekisteröitymislomakkeen-kentät)
 
-Täytä kentät tietojesi perusteella. Sovellus kertoo, jos kentät ovat täytetty väärin. Tällöin kenttä muuttuu punaiseksi ja näet virheilmoituksen kentän alapuolella. Katso lisätietoa virheilmoituksista kohdasta [Rekisteröitymisen virheilmoiutukset](#rekistoroitymisen-virheilmoitukset)
-
-Kun kaikki kentät ovat täytetty, tutustu sovelluksen käyttöehtoihin ja tietosuojailmoitukseen. Tämän jälkeen klikkaa neliötä hyväksyäksesi käyttöehdot ja tietosuojailmoituksen. **Tämä on pakollista**.
-
-**kuva neliöstä tyhjänä ja täytettynä**
+Kun kaikki kentät ovat täytetty, tutustu sovelluksen käyttöehtoihin ja tietosuojailmoitukseen. Tämän jälkeen klikkaa hyväksytyksi käyttöehdot ja tietosuojailmoituksen. **Tämä on pakollista**.
 
 Oikein täytetyssä lomakkeessa ei ole näkyvissä punaisia virheviestejä.
 
-**kuva täytetystä rekisteröitymislomakkeesta**
-
 Paina lopuksi 'Rekisteröidy' painiketta. Sovellus ilmoittaa onnistuneesta rekisteröitymisestä.
 
-**kuva onnistuneesta rekisteröitymisestä**
+## Rekisteröitymislomakkeen kentät
 
-Jos rekisteröityminen ei onnistu sovellus ilmoittaa siitä virheviestillä. Huomasithan hyväksy käyttöehdon ja tietosuojailmoituksen klikkaamalla neliötä?
+### Käyttäjänimi
 
-### Rekisteröitymisen virheilmoitukset
-
-#### Käyttäjänimen virheilmoitukset
+Käyttäjänimellä pelaaja voidaan tunnistaa. Käyttäjänimi on pakollinen.
 
 | Virheilmoitus                                        | Selitys                                                                                                                            |
 |------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
@@ -69,7 +56,9 @@ Jos rekisteröityminen ei onnistu sovellus ilmoittaa siitä virheviestillä. Huo
 | Käyttäjänimi on pakollinen.                          | Käyttäjänimi kenttä on jätetty tyhjäksi. Käyttäjänimi on pakollinen, joten kenttää ei voi jättää tyhjäksi.                         |
 | Käyttäjänimi tulee olla uniikki.                     | Yrität käyttää käyttäjänimeä, joka on jo käytössä. Voit tehdä käyttäjänimestä uniikin esimerkiksi lisäämällä sen perään numeroita. |
 
-#### Sähköpostin virheilmoitukset
+### Sähköposti
+
+Sähköposti osoitetta käytetään pelaajan tunnistamiseen ja sen avulla voi palauttaa unohtuneen salasanan.
 
 | Virheilmoitus                                      | Selitys                                                                                                                                                                                                   |
 |----------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -78,22 +67,24 @@ Jos rekisteröityminen ei onnistu sovellus ilmoittaa siitä virheviestillä. Huo
 | Sähköpostin tulee olla uniikki.                    | Sähköposti osoitteesi on jo käytössä. Jos olet unohtanut salasanasi, niin voit palauttaa salasani käyttämällä salasanan palauttamis toimintoa. Muussa tapauksessa ota yhteyttä kurssin vastuu opettajaan. |
 | Sähköpostiosoite on virheellinen.                  | Sähköpostin tulee olla muotoa _etuosa@loppuosa.verkkotunnus_, jossa verkkotunnus on esimerkiksi _fi_ tai _com_. Tarkista, että sähköposti osoitteesi on tässä muodossa.                                   |
 
-#### Opiskelijanumeron virheilmoitukset
+### Opiskelijanumero
+
+Opiskelijanumero on vapaaehtoinen. Jos peliä käytetään arviointiin, niin tällöin opiskelija voidaan tunnistaa opiskelijanumeron avulla.
 
 | Virheilmoitus                                            | Selitys                                                                                     |
 |----------------------------------------------------------|---------------------------------------------------------------------------------------------|
 | Opiskelijanumeron tulee olla enintään 100 merkkiä pitkä. | Syötit liian pitkän opiskelijanumeron. Opiskelijanumeron tulee olla alle 100 merkkiä pitkä. |
 | Opiskelijanumeron tulee  olla luku.                      | Opiskelijanumerossasi on kirjaimia. Opiskelijanumeron tulee sisältää pelkkiä numeroita.     |
 
-#### Vuosikurssin virheilmoitukset
+### Vuosikurssi
 
-Vuosikurssin tulee olla luku. Jos kentässä on kirjaimia, niin et voi lähettää rekisteröitymislomaketta.
+Vuosikurssin tulee olla luku. Jos kentässä on kirjaimia, niin rekisteröitymislomaketta ei voi lähettää. Vuosikurssin lisääminen on vapaaehtoista.
 
 | Virheilmoitus                                | Selitys                                                                                  |
 |----------------------------------------------|------------------------------------------------------------------------------------------|
 | Vuosikurssin tulee olla enintään C-99999999. | Syötit liian pitkän vuosikurssin. Vuosikurssin tulee olla maksimissaan 10 merkkiä pitkä. |
 
-#### Salasanan virheilmoitukset
+### Salasana
 
 Salasana kentän alla on indikaattori, joka kertoo, miten turvallinen salasanansi on. Turvallinen salasana on tarpeeksi pitkä. Salasanassa voi käyttää mitä tahansa merkkejä, mutta huomio, että alussa ja lopussa käytetyt välilyönnit poistetaan salasanan tallennuksen yhteydessä.
 
@@ -107,55 +98,45 @@ Turvallinen vaihtoehto salasanalle, on esimerkiksi selaimen generoima salasana, 
 | Salasana ei voi olla sama kuin muut syötetyt kentät.         | Yritit syöttää salasanan, joka on kopio jostain muusta käyttäjätiedostasi. Salasana ei voi olla kopio muusta kentästä.                                       |
 | Salasana on liian heikko. Paranna salasanasi turvallisuutta. | Salasanan tulee olla vähintään kohtalainen. Paranna salasanasi turvallisuutta esimerkiksi keksimällä pidempi salasana ja välttämällä toistuvia merkkijonoja. |
 
-## Kirjautuminen
+# Kirjautuminen
 
 Kirjautumista varten tarvitset käyttäjänimesi ja salasanan.
 
-**kuva kirjautumislomakkeesta**
-
-Kirjoitra käyttäjänimesi ja salasanansi kirjautumislomakkeeseen. Tämä jälkeen klikkaa 'Kirjaudu'-painiketta. Jos et muista salasanaasi, niin klikkaa 'Kirjaudu'-painikkeen vieressä olevaa linkkiä.
+Kirjoitra käyttäjänimesi ja salasanansi kirjautumislomakkeeseen, joka on sovelluksen etusivulla. Tämä jälkeen klikkaa 'Kirjaudu'-painiketta. Jos et muista salasanaasi, niin voit palauttaa sen (katso [Unohtuneen salasanan palautus](#user-content-unohtuneen-salasanan-palautus))
 
 ## Unohtuneen salasanan palautus
 
-Käyttäjä voi palauttaa salasanansa klikkaamalla linkkiä kirjautumissivulta 'Kirjaudu'-painikkeen vieressä. Voit palauttaa salasanan myös klikkaamalla [tätä linkkiä](https://bakteeripeli.it.helsinki.fi/valiaikainenSalasana).
+Käyttäjä voi palauttaa salasanansa klikkaamalla linkkiä kirjautumissivulla. Voit palauttaa salasanan myös klikkaamalla [tätä linkkiä](https://bakteeripeli.it.helsinki.fi/valiaikainenSalasana).
 
-**kuva kohdasta, josta voi vaihtaa salasanan **
+Tarvitset salasanan vaihtamista varten **käyttäjänimen** tai **opiskelijanumeron** sekä **sähköpostiosoitteen**.
 
-Tarvitset salasanan vaihtamista varten **käyttäjänimen** sekä **sähköpostiosoitteen**.
+Jos et muista käyttäjänimeäsi tai sinulla ei ole opiskelijanimeroa laita sähköpostiviesti kurssin vastuu opettajalle, jotta saat käyttäjänimen tietoosi.
 
-**kuva salasanan palautuslomakkeesta**
+Saat käyttäjätiliisi yhdistettyyn sähköpostiosoitteeseen väliaikaisen salasanan, joka on voimassa 15 minuuttia. Kirjaudu tällä salasanalla sisään ja vaihda salasanasi profiilistasi. Katso lisätietoa kohdasta (#user-content-käyttäjätietojen-muokkaaminen-profiilisivulla).
 
-Jos et muista käyttäjätunnusta laita sähköpostiviesti kurssin vastuu opettajalle, jotta saat käyttäjätunnuksen tietoosi.
+# Profiili
 
-Saat käyttäjätiliisi yhdistettyyn sähköpostiosoitteeseen väliaikaisen salasanan, joka on voimassa 15 minuuttia. Kirjaudu tällä salasanalla sisään ja vaihda salasanasi profiilistasi. Katso lisätietoa kohdasta [Salasanan vaihtaminen profiilissa]()
+Näet profiilitietosi klikkaamalla käyttäjänimeäsi, joka näkyy sivun ylälaidassa.
 
-## Profiili
+Profiilisivulla näkyy käyttäjätunnus, opiskelijanumero, sähköposti ja vuosikurssi. Lisäksi profiilisivulla näkyy kaikki suoritukset, jotka olet pelannut läpi onnistuneesti.
 
-Näet profiili tietosi klikkaamalla käyttäjänimeäsi, joka näkyy sivun ylälaidassa.
-
-**kuva, jossa näkyy käyttähjän nimi sekä se mistä profiili sivun saa auki.**
-
-Profiili sivulla näkyy käyttäjätunnus, opiskelijanumero, sähköposti ja vuosikurssi. Lisäksi profiili sivulla näkyy kaikki suoritukset, jotka olet pelannut läpi onnistuneesti.
-
-### Käyttäjätilin poistaminen profiilisivulla
+## Käyttäjätilin poistaminen profiilisivulla
 
 Käyttäjätilin voi poistaa profiilisivulla klikkaamalla 'Poista käyttäjätunnus'-painiketta. Painiketta klikkaamalla avautuu ikkuna, johon sinun tulee syöttää salasanasi ja klikata 'Poista käyttäjätunnus'-painiketta.
 
-Tämän jälkeen käyttäjätilisi on poistettu ja sinut ohjataan pelin etusivulle. Tietosi poistuu järjestelmästä XXX ajan kuluttua.
+Tämän jälkeen käyttäjätilisi on poistettu ja sinut ohjataan pelin etusivulle. Tietosi poistuu järjestelmästä etkä voi enää palauttaa tiliäsi.
 
-### Käyttäjätietojen muokkaaminen profiilisivulla
+## Käyttäjätietojen muokkaaminen profiilisivulla
 
-Kun klikkaat profiilisivulla painiketta 'Muokkaa käyttäjätietoja' avautuu ikkuna, jossa voit vaihtaa käyttäjätietojasi. Voit vaihtaa minkä tahansa tiedon. Jokaiseen kenttään pätee saman säännöt kuin rekisteröinnissä.
+Kun klikkaat profiilisivulla painiketta 'Muokkaa käyttäjätietoja' avautuu ikkuna, jossa voit vaihtaa käyttäjätietojasi. Voit vaihtaa minkä tahansa tiedon. Jokaiseen kenttään pätee samat säännöt kuin [rekisteröinnissä](#user-content-rekisteröitymislomakkeen-kentät).
 
-Täytä lopuksi lomakkeen viimeiseen kenttään salasanasi. Klikkaa lopuksi 'Tallenna muutokset'-painiketta. Jos muokkaaminen onnistui, niin näet siitä ilmoituksen.
+Täytä lopuksi lomakkeen viimeiseen kenttään salasanasi (Jos olet vaihtamassa salasanaasi, laita tähän väliaikainen salasanasi). Klikkaa lopuksi 'Tallenna muutokset'-painiketta. Jos muokkaaminen onnistui, niin näet siitä ilmoituksen.
 
-## Pelin pelaaminen
+# Pelin pelaaminen
 
 Valitse sovelluksen etusivulta, minkä pelin haluat pelata. Peli alkaa kun klikkaat haluamaasi peliä.
 
 Peli alkaa näyttämällä anamneesin. Kun olet lukenut anamneesin voit siirtyä seuraavaan vaiheeseen klikkaamalla 'Tutkimukset' välilehteä.
-
-**kuva anamneesiväliolehdestä, jossa näkyy tutkimukset välilehti**
 
 Tutkimukset välilehdeltä ensin aukeaa 'Näytteenotto'. Valitse näyte ja klikkaa 'Ota näyte'-painiketta. Oikean näytteen valittuasi siirryt automaattisesti 'Testejä'-välilehdelle.
 
@@ -169,23 +150,29 @@ Diagnoosi välilehdellä syötetään bakteerin nimi. Sovellus ehdottaa bakteere
 
 Jos kirjoitit oikean bakteerin, niin näkyviin tulee lopputeksti tai kuva. Lisäksi saat suoritusmerkinnän tehdystä tapauksesta. Voit tarkastella suoritettuja tapauksia profiilisivulta. 
 
-## Opettaja-käyttäjän toiminnot
+# Opettaja-käyttäjän toiminnot
 
 Opettaja voi erilaisten komponenttien lisäyksen lisäksi tehdä samat toiminnot kuin opiskelija eli hän voi myös pelata pelejä sekä muokata omia tietojaan.
 
-### Bakteerien hallinta
+## Bakteerien hallinta
 
 Uuden bakteerin voi lisätä kirjoittamalla bateerin nimen kenttään ja klikkaamalla painiketta 'Lisää bakteeri'. Voit lisätä vain yhden kutakin bakteeria. Lisäyksen jälkeen bakteeria voi muokata tai poistaa. Muokkaus tapahtuu klikkamalla 'Muokkaa'-painiketta. Kun painiketta on klikattu, bakteerin nimen voi vaihtaa. Muokkauksen voi keskeyttää muokkaustilassa klikkaamalla 'Lopeta muokkaus'-painiketta. Muutokset voi tallentaa klikkaamalla 'Tallenna'-painiketta. Poistaminen tapahtuu klikkaamalla 'Poista'-painiketta. 
 
-### Tapausten hallinta
+## Tapausten hallinta
 
 Tapaukset ovat pelejä, joita opiskelijat voivat suorittaa. 
 
-#### Luo uusi tapaus
+### Luo uusi tapaus
 
-Tapaus luodaan täyttämällä lomake, joka aukeaa tapauksen hallinta sivulta klikkaamalla painiketta 'Luo uusi tapaus'. Jos yrität tallentaa tapausta ja saat virheviestin 'Tapausta ei voida lisätä, tarkista lisäämäsi syötteet.', niin jokin lomakkeen kenttä on täytetty virheellisesti. Seuraavaksi käydään läpi jokainen lomakkeen kenttä ja selitetään niissä esiintyvät virhetilanteet.
+Tapaus luodaan täyttämällä lomake, joka aukeaa tapauksen hallinta sivulta klikkaamalla painiketta 'Luo uusi tapaus'. Jos yrität tallentaa tapausta ja saat virheviestin 'Tapausta ei voida lisätä, tarkista lisäämäsi syötteet.', niin jokin lomakkeen kenttä on täytetty virheellisesti. Lisätietoa tapauslomakkeen kentistä kohdassa [Tapauslomakkeen kentät](#user-content-tapauslomakkeen-kentät).
 
-##### Nimi
+### Muokkaa tapausta
+
+Tapausta voi muokata klikkaamalla 'Muokkaa'-tapauksen nimen vierestä. Tapauksen muokkauksessa voi muokata tapauksen kenttiä. Kentät noudattavat samoja sääntöjä, kuin tapauksen lisäys. Lisätietoa lomakkeen kentistä kohdassa [Tapauslomakkeen kentät](#user-content-tapauslomakkeen-kentät).
+
+### Tapauslomakkeen kentät
+
+#### Nimi
 
 Tapauksen nimi näkyy opiskelijalle, kun hän valitsee pelin. Se kuvaa peliä.
 
@@ -198,7 +185,7 @@ Mahdolliset virheviestit
 | Nimi on pakollinen.                          | Nimi kenttä on jätetty tyhjäksi. Tapaukselle ei voi antaa tyhjää nimeä.    |
 | Nimen tulee olla uniikki.                    | Saman niminen tapaus on jo lisätty. Tapausten nimien tulee olla uniikkeja. |
 
-##### Bakteeri
+#### Bakteeri
 
 Avaamalla valikon voit valita tapaukselle bakteerin. 
 
@@ -206,7 +193,7 @@ Avaamalla valikon voit valita tapaukselle bakteerin.
 |-------------------|-------------------------------------------------------------------------------------------------------|
 | Valitse bakteeri. | Bakteeria ei ole valittu. Valitse tapauksen bakteeri valikosta. Bakteeria ei voi jättää valitsematta. |
 
-###### Anamneesi
+#### Anamneesi
 
 Anamneesi kenttään kirjoitetaan tapauksen selitys. Anamneesin voi jättää tyhjäksi.
 
@@ -214,7 +201,7 @@ Anamneesi kenttään kirjoitetaan tapauksen selitys. Anamneesin voi jättää ty
 |-----------------------------------------------------|--------------------------------------------------------------------------------|
 | Anamneesin tulee olla enintään 15000 merkkiä pitkä. | Anamneesi on liian pitkä. Anamneesi voi olla maksimissaan 15000 merkkiä pitkä. |
 
-##### Lopputeksti
+#### Lopputeksti
 
 Lopputeksti näkyy käyttäjälle, kun käyttäjä on pelannut pelin läpi. Lopputekstin voi jättää tyhjäksi.
 
@@ -222,11 +209,11 @@ Lopputeksti näkyy käyttäjälle, kun käyttäjä on pelannut pelin läpi. Lopp
 |-------------------------------------------------------|------------------------------------------------------------------------------------|
 | Lopputekstin tulee olla enintään 15000 merkkiä pitkä. | Lopputeksti on liian pitkä. Lopputeksti voi olla maksimissaan 15000 merkkiä pitkä. |
 
-##### Loppukuva
+#### Loppukuva
 
 Loppukuva on kuva, joka näkyy käyttäjälle tapauksen suorittamisen jälkeen. Loppukuvan voi jättää tyhjäksi.
 
-##### Näytteiden hallinta
+#### Näytteiden hallinta
 
 Klikkaamalla otsikkoa voit piilottaa näytteiden hallinta. Jos otsikossa lukee 'klikkaa näyttääksesi', niin näytteiden hallinta on piilotettu. Klikkaa otsikkoa, niin saat näytteiden hallinnan esille.
 
@@ -239,7 +226,7 @@ Näytevaihtoehdon voi poistaa klikkaamalla 'Poista' painiketta näytevaihtoehdon
 | Näytteen kuvauksen tulee olla enintään 1000 merkkiä pitkä. | Näytteen kuvaus on liian pitkä. Näytteen kuvaus voi olla maksimissaan 1000 merkkiä pitkä.          |
 | Näyte on jo lisätty listaan.                               | Näytteen voi lisätä listaan vain kerran. Kahta näytettä samalla kuvauksella ei voi lisätä listaan. |
 
-##### Testiryhmien hallinta
+#### Testiryhmien hallinta
 
 Testiryhmien hallinnan voi piilottaa. Jos otsikossa lukee 'klikkaa näyttääksesi', niin testiryhmien hallinta on piilotettu. Klikkaa otsikkoa, niin saat testiryhmien hallinnan näkyviin. Testiryhmien hallinnassa on valinta 'Näytä muokkaustoiminnallisuus'. Jos tämä valinta on valittuna, niin muokkaustoiminnallisuus on käytössä. Jos valintaa ei ole valittuna, niin testiryhmiä ei voi muokata.
 
@@ -250,25 +237,29 @@ Yksittäisen testin voi poistaa klikkaamalla testin vierestä 'Poista' painikett
 Kun testiryhmiä on lisätty useampi, niiden järjestystä voi vaihtaa käyttämällä testiryhmän vieressä näkyviä nuolia. Nuolta klikkaamalla testiryhmä siirtyy nuolen osoittamaan suuntaan. Testiryhmien järjestys kertoo, missä järjestyksessä käyttäjän tulee suorittaa testiryhmät.
 
 
-#### Muokkaa tapausta
-
-Tapausta voi muokata klikkaamalla 'Muokkaa'-tapauksen nimen vierestä. Tapauksen muokkauksessa voi muokata tapauksen kenttiä. Kentät noudattavat samoja sääntöjä, kuin tapauksen lisäys.
-
-#### Poista tapaus
+### Poista tapaus
 
 Tapauksen voi poistaa klikkaamalla 'Poista'-painiketta tapauksen nimen vierestä. Poistettua tapausta ei voi palauttaa.
 
-#### Lisää vinkkejä tapaukselle
+### Lisää vinkkejä tapaukselle
 
 Käyttäjä saa oletusvirheviestin, jos hän valitsee tapauksen testit väärässä järjestyksessä. Tapauksen testeille voi lisätä omia virheviestejä valitsemalla 'Lisää virheviestejä' tapauksen nimen vierestä. Virheviestin hallinnassa voit valita testin ja kirjoittaa siihen liittyvän viestin. Viesti tallennetaan klikkaamalla 'Tallenna muutokset'. Jos haluat muuttaa testin virheviestiä, niin valitse testi, jonka virheviestiä haluat muokata valikosta. Tämän jälkeen voit vaihtaa virheviestiä. Jos haluat poistaa virheviestin, valitse testi, jolla on virheviesti valikosta ja tyhjennä virheviesti kenttä, niin virheviesti poistuu.
 
-### Testien hallinta
+## Testien hallinta
 
-#### Luo uusi testi
+Sovelluksessa voi lisätä, muokata ja poistaa tapauksiin liittyviä testejä.
+
+### Luo uusi testi
 
 Uuden testin luominen tehdään lomakkeella. Testin voi tallentaa klikkaamalla 'Tallenna' luomislomakkeesta.
 
-##### Nimi
+### Muokkaa testiä
+
+Luotua testiä voi muokata klikkaamalla 'Muokkaa' testin nimen vierestä. 
+
+### Testilomakkeen kentät
+
+#### Nimi
 
 Testille annetaan nimi.
 
@@ -279,7 +270,7 @@ Testille annetaan nimi.
 | Nimi on pakollinen.                          | Nimi-kenttää ei voi jättää tyhjäksi.                                     |
 | Nimen tulee olla uniikki.                    | Saman niminen testi on jo lisätty. Testejen nimien tulee olla uniikkeja. |
 
-##### Tyyppi
+#### Tyyppi
 
 Testin tyyppi on pakollinen valinta. Valitse tyyppi valikosta.
 
@@ -287,13 +278,17 @@ Testin tyyppi on pakollinen valinta. Valitse tyyppi valikosta.
 |-----------------------|--------------------------------------------|
 | Tyyppi on pakollinen. | Testin tyyppiä ei voi jättää valitsematta. |
 
-##### Kuvat
+#### Kuvat
 
 Testille voi lisätä kontrollikuvan, positiivisen ja negatiivisen oletus kuvan. Jokaisen kuvan voi vaihtaa valitsemalla uuden kuvan, joka lisätään.
 
-##### Bakteerikohtaiset kuvat
+#### Bakteerikohtaiset kuvat
 
 Testille voi lisätä bakteerikohtaisen kuvan. Valitse ensin bakteeri, jolle kuva lisätään. ja tämän jälkeen valitse bakteerikohtainen kuva. Kun olet valinnut kuvan, niin klikkaa 'Tallenna bakteerikohtainen kuva'-painiketta. Voit poistaa bakteerikohtaisen kuvan lisäyksen jälkeen klikkaamalla 'Poista kuva' kuvan vierestä. yhtä bakteeria kohden voi lisätä vain yhden kuvan, joten jos et löydä bakteeria listasta, sille on todennäköisesti jo lisätty kuva tai sitten bakteeria ei ole vielä lisätty sovellukseen.
+
+### Testin poistaminen
+
+Testin voi poistaa avaamalla testin muokkauslomakkeen. Lomakkeen yläosassa on 'Poista'-painike, jota klikkaamalla testin voi poistaa.
 
 ### Suoritusten hallinta
 
