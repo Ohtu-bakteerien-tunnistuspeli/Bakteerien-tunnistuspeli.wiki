@@ -1,7 +1,7 @@
 Sisällysluettelo
 
 * [Rekisteröityminen](#user-content-rekisteröityminen)
-  * [Rekisteröitymisen virheilmoitukset](#rekisteroitymisen-virheilmoiutukset)
+  * [Rekisteröitymisen virheilmoitukset](#user-content-rekisteröitymisen-virheilmoitukset)
     * [Käyttäjänimen virheilmoitukset](#kayttajanimen-virheilmoitukset)
     * [Sähköpostin virheilmoitukset](#sähkopostin-virheilmoitukset)
     * [Opiskelijanumeron virheilmoitukset](#opiskelijanumeron-virheilmoitukset)
