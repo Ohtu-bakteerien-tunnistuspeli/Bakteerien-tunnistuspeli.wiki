@@ -1,11 +1,11 @@
 Sisällysluettelo
 
 * [Rekisteröityminen](#user-content-rekisteröityminen)
-  * [Rekisteröitymisen virheilmoitukset](#user-content-rekisteröitymisen-virheilmoitukset)
-    * [Käyttäjänimen virheilmoitukset](#user-content-käyttäjänimen-virheilmoitukset)
-    * [Sähköpostin virheilmoitukset](#user-content-sähkopostin-virheilmoitukset)
-    * [Opiskelijanumeron virheilmoitukset](#user-content-opiskelijanumeron-virheilmoitukset)
-    * [Salasanan virheilmoitukset](#user-content-salasanan-virheilmoitukset)
+  * [Rekisteröitymislomakkeen kentät](#user-content-rekisteröitymislomakkeen-kentät)
+    * [Käyttäjänimi](#user-content-käyttäjänimi)
+    * [Sähköposti](#user-content-sähkoposti)
+    * [Opiskelijanumero](#user-content-opiskelijanumero)
+    * [Salasana](#user-content-salasana)
 * [Kirjautuminen](#user-content-kirjautminen)
 * [Unohtuneen salasanan palautus](#user-content-unohtuneen-salasanan-palautus)
 * [Profiili](#user-content-profiili)
