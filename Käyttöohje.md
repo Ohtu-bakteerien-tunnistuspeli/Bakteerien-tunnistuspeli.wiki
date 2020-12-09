@@ -146,9 +146,7 @@ Kun olet tehnyt kaikki pakolliset testit, voit tehdä diagnoosin. Tällöin 'Dia
 
 Diagnoosi välilehdellä syötetään bakteerin nimi. Sovellus ehdottaa bakteereita kirjoittamasi perusteella. 
 
-Jos kirjoitit oikean bakteerin, niin näkyviin tulee lopputeksti tai kuva. Lisäksi saat suoritusmerkinnän tehdystä tapauksesta. Voit tarkastella suoritettuja 
-
-
+Jos kirjoitit oikean bakteerin, niin näkyviin tulee lopputeksti tai kuva. Lisäksi saat suoritusmerkinnän tehdystä tapauksesta. Voit tarkastella suoritettuja tapauksia profiilisivulta. 
 
 ## Opettaja-käyttäjän toiminnot
 
@@ -156,7 +154,83 @@ Opettaja voi erilaisten komponenttien lisäyksen lisäksi tehdä samat toiminnot
 
 ### Bakteerien hallinta
 
+Uuden bakteerin voi lisätä kirjoittamalla bateerin nimen kenttään ja klikkaamalla painiketta 'Lisää bakteeri'. Voit lisätä vain yhden kutakin bakteeria. Lisäyksen jälkeen bakteeria voi muokata tai poistaa. Muokkaus tapahtuu klikkamalla 'Muokkaa'-painiketta. Kun painiketta on klikattu, bakteerin nimen voi vaihtaa. Muokkauksen voi keskeyttää muokkaustilassa klikkaamalla 'Lopeta muokkaus'-painiketta. Muutokset voi tallentaa klikkaamalla 'Tallenna'-painiketta. Poistaminen tapahtuu klikkaamalla 'Poista'-painiketta. 
+
 ### Tapausten hallinta
+
+Tapaukset ovat pelejä, joita opiskelijat voivat suorittaa. 
+
+#### Luo uusi tapaus
+
+Tapaus luodaan täyttämällä lomake, joka aukeaa tapauksen hallinta sivulta klikkaamalla painiketta 'Luo uusi tapaus'. Jos yrität tallentaa tapausta ja saat virheviestin 'Tapausta ei voida lisätä, tarkista lisäämäsi syötteet.', niin jokin lomakkeen kenttä on täytetty virheellisesti. Seuraavaksi käydään läpi jokainen lomakkeen kenttä ja selitetään niissä esiintyvät virhetilanteet.
+
+##### Nimi
+
+Tapauksen nimi näkyy opiskelijalle, kun hän valitsee pelin. Se kuvaa peliä.
+
+Mahdolliset virheviestit
+
+| Virheilmoitus                                | Selitys                                                                    |
+|----------------------------------------------|----------------------------------------------------------------------------|
+| Nimen tulee olla vähintään 2 merkkiä pitkä.  | Annettu nimi on liian lyhyt. Nimen tulee olla vähintään 2 merkkiä pitkä.   |
+| Nimen tulee olla enintään 100 merkkiä pitkä. | Annettu nimi on liian pitkä. Nimen tulee olla enintään 100 merkkiä pitkä.  |
+| Nimi on pakollinen.                          | Nimi kenttä on jätetty tyhjäksi. Tapaukselle ei voi antaa tyhjää nimeä.    |
+| Nimen tulee olla uniikki.                    | Saman niminen tapaus on jo lisätty. Tapausten nimien tulee olla uniikkeja. |
+
+##### Bakteeri
+
+Avaamalla valikon voit valita tapaukselle bakteerin. 
+
+| Virheilmoitus     | Selitys                                                                                               |
+|-------------------|-------------------------------------------------------------------------------------------------------|
+| Valitse bakteeri. | Bakteeria ei ole valittu. Valitse tapauksen bakteeri valikosta. Bakteeria ei voi jättää valitsematta. |
+
+###### Anamneesi
+
+Anamneesi kenttään kirjoitetaan tapauksen selitys. Anamneesin voi jättää tyhjäksi.
+
+| Virheilmoitus                                       | Selitys                                                                        |
+|-----------------------------------------------------|--------------------------------------------------------------------------------|
+| Anamneesin tulee olla enintään 15000 merkkiä pitkä. | Anamneesi on liian pitkä. Anamneesi voi olla maksimissaan 15000 merkkiä pitkä. |
+
+##### Lopputeksti
+
+Lopputeksti näkyy käyttäjälle, kun käyttäjä on pelannut pelin läpi. Lopputekstin voi jättää tyhjäksi.
+
+| Virheilmoitus                                         | Selitys                                                                            |
+|-------------------------------------------------------|------------------------------------------------------------------------------------|
+| Lopputekstin tulee olla enintään 15000 merkkiä pitkä. | Lopputeksti on liian pitkä. Lopputeksti voi olla maksimissaan 15000 merkkiä pitkä. |
+
+##### Loppukuva
+
+Loppukuva on kuva, joka näkyy käyttäjälle tapauksen suorittamisen jälkeen. Loppukuvan voi jättää tyhjäksi.
+
+##### Näytteiden hallinta
+
+Klikkaamalla otsikkoa voit piilottaa näytteiden hallinta. Jos otsikossa lukee 'klikkaa näyttääksesi', niin näytteiden hallinta on piilotettu. Klikkaa otsikkoa, niin saat näytteiden hallinnan esille.
+
+Kirjoita haluttu näytevaihtoehto kenttään. Jos näytevaihtoehto on oikea vastaus, niin laita ruksi ruutuun 'Oikea vastaus'. Klikkaa painiketta '+' lisätäksesi näytteen. Voit lisätä tapaukseen vain yhden oikean näytevaihtoehdon. Kun oikea vastaus on lisätty, 'Oikea vastaus'-valintaa ei voi enää valita. 
+
+Näytevaihtoehdon voi poistaa klikkaamalla 'Poista' painiketta näytevaihtoehdon vieressä.
+
+| Virheilmoitus                                              | Selitys                                                                                            |
+|------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
+| Näytteen kuvauksen tulee olla enintään 1000 merkkiä pitkä. | Näytteen kuvaus on liian pitkä. Näytteen kuvaus voi olla maksimissaan 1000 merkkiä pitkä.          |
+| Näyte on jo lisätty listaan.                               | Näytteen voi lisätä listaan vain kerran. Kahta näytettä samalla kuvauksella ei voi lisätä listaan. |
+
+##### Testiryhmien hallinta
+
+Testiryhmien hallinnan voi piilottaa. Jos otsikossa lukee 'klikkaa näyttääksesi', niin testiryhmien hallinta on piilotettu. Klikkaa otsikkoa, niin saat testiryhmien hallinnan näkyviin. Testiryhmien hallinnassa on valinta 'Näytä muokkaustoiminnallisuus'. Jos tämä valinta on valittuna, niin muokkaustoiminnallisuus on käytössä. Jos valintaa ei ole valittuna, niin testiryhmiä ei voi muokata.
+
+Uusi testiryhmä luodaan klikkaamalla painiketta 'Aloita uusi testiryhmä'. Testiryhmään saa lisättyä testin klikkaamalla 'Lisää tyhjä testi'. Valitse tyhjälle testille tyhjä testi valikosta ja klikkaa tämän jälkeen 'Lisää testi'. Testin voi valita pakolliseksi valitsemalla 'Pakollinen'-valinnan. Kun testin on lisännyt, sen voi asettaa positiiviseksi valitsemalla 'Positiivinen'-valinnan testin vierestä. Jos testille on vaihtoehtoisia testejä, ne voidaan lisätä valitsemalla valikosta vaihtoehtoinen testi ja klikkaamalla 'Lisää vaihtoehtoinen testi'-painiketta. Yksittäisen testin voi poistaa klikkaamalla testin vierestä 'Poista' painiketta. Uuden testin testiryhmään voi lisätä klikkaamalla 'Lisää tyhjä testi' ja toistamalla testin lisäyksen vaiheet.
+
+Jos haluamaasi testiä ei löydu valikosta, niin se saattaa olla jo käytössä tapauksessa tai sitä ei olla vielä lisätty testeihin.
+
+#### Muokkaa tapausta
+
+#### Poista tapaus
+
+#### Lisää vinkkejä tapaukselle
 
 ### Testien hallinta
 
