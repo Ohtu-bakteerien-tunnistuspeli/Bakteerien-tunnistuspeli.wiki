@@ -226,14 +226,24 @@ Uusi testiryhmä luodaan klikkaamalla painiketta 'Aloita uusi testiryhmä'. Test
 
 Yksittäisen testin voi poistaa klikkaamalla testin vierestä 'Poista' painiketta. Uuden testin testiryhmään voi lisätä klikkaamalla 'Lisää tyhjä testi' ja toistamalla testin lisäyksen vaiheet. Ulompi 'Poista painike poistaa testin ja sen vaihtoehtoiset testit. Uuden testiryhmän voi lisätä klikkaamalla 'Aloita uusi testiryhmä' ja toistamalla vaiheet uudella testiryhmällä.
 
+Kun testiryhmiä on lisätty useampi, niiden järjestystä voi vaihtaa käyttämällä testiryhmän vieressä näkyviä nuolia. Nuolta klikkaamalla testiryhmä siirtyy nuolen osoittamaan suuntaan. Testiryhmien järjestys kertoo, missä järjestyksessä käyttäjän tulee suorittaa testiryhmät.
+
 
 #### Muokkaa tapausta
 
+Tapausta voi muokata klikkaamalla 'Muokkaa'-tapauksen nimen vierestä. Tapauksen muokkauksessa voi muokata tapauksen kenttiä. Kentät noudattavat samoja sääntöjä, kuin tapauksen lisäys.
+
 #### Poista tapaus
+
+Tapauksen voi poistaa klikkaamalla 'Poista'-painiketta tapauksen nimen vierestä. Poistettua tapausta ei voi palauttaa.
 
 #### Lisää vinkkejä tapaukselle
 
+Käyttäjä saa oletusvirheviestin, jos hän valitsee tapauksen testit väärässä järjestyksessä. Tapauksen testeille voi lisätä omia virheviestejä valitsemalla 'Lisää virheviestejä' tapauksen nimen vierestä. Virheviestin hallinnassa voit valita testin ja kirjoittaa siihen liittyvän viestin. Viesti tallennetaan klikkaamalla 'Tallenna muutokset'. Jos haluat muuttaa testin virheviestiä, niin valitse testi, jonka virheviestiä haluat muokata valikosta. Tämän jälkeen voit vaihtaa virheviestiä. Jos haluat poistaa virheviestin, valitse testi, jolla on virheviesti valikosta ja tyhjennä virheviesti kenttä, niin virheviesti poistuu.
+
 ### Testien hallinta
+
+
 
 ### Suoritusten hallinta
 
