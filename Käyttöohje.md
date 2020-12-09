@@ -276,6 +276,8 @@ Testille voi lisätä bakteerikohtaisen kuvan. Valitse ensin bakteeri, jolle kuv
 
 ### Suoritusten hallinta
 
+Suoritusten hallinnasta näet jokaisen käyttäjän ja voit tarkastella käyttäjän suorituksia klikkaamalla 'Näytä suoritukset'-painiketta käyttäjän vieressä. Voit tallentaa kaikki suorituksen Excle-muodossa klikkaamalla 'Tallenna Excel-muodossa'-painiketta. Voit poistaa kaikki suoritukset klikkaamalla 'Poista suoritukset'-painiketta.
+
 ### Käyttäjien hallinta
 
-Jos kohtaat Bakteeripelissä ongelmia, voit olla yhteydessä kurssin vastuuopettajaan.
+Käyttäjien hallinnassa voit poistaa käyttäjiä. Käyttäjän voi poistaa klikkaamalla 'Poista' käyttäjän riviltä. Käyttäjiä voi myös ylentää opettajakäyttäjäksi klikkaamalla 'Ylennä'-painiketta käyttäjän vierestä. Opettajakäyttäjän voi alentaa tavalliseksi käyttäjäksi klikkaamalla 'Alenna'-painiketta.
