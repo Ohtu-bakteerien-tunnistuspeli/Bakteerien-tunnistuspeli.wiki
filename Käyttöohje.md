@@ -1,6 +1,6 @@
 Sisällysluettelo
 
-* [Rekisteröityminen](#user-content-rekisteroityminen)
+* [Rekisteröityminen](#user-content-rekisteröityminen)
   * [Rekisteröitymisen virheilmoitukset](#rekisteroitymisen-virheilmoiutukset)
     * [Käyttäjänimen virheilmoitukset](#kayttajanimen-virheilmoitukset)
     * [Sähköpostin virheilmoitukset](#sähkopostin-virheilmoitukset)
