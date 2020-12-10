@@ -15,6 +15,6 @@ The application currently has a feature that allows administrator level users (t
 
 E.g. the validation error messages concerning the terms of use and the privacy policy differ from the other validation messages found in the same registration form. All validation related messages should probably look somewhat similar.
 
-#### Imporoving the validation criteria for certain fields
+#### Improving the validation criteria for certain fields
 
 E.g. the use of whitespaces could be restricted in certain text input fields like the username or the name of a case. Currently the names have to be at least two characters long, but for example three consecutive whitespaces fulfill this criteria and could actually cause some confusion when encountered in the UI.
