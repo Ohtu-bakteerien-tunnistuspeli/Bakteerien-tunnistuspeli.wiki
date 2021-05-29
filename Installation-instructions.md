@@ -33,7 +33,7 @@ after which you need to navigate back to the backend directory and use the same 
 
 ```npm install```
 
-Before or after intall, you need to take language library into use by navigating to backend or frontend directory and running command:
+Before or after install, you need to take language library into use by navigating to backend or frontend directory and running command:
 
 ```npm run library```
 
@@ -185,7 +185,18 @@ services:
 
     to start the necessary containers in the background.
 
-7. Automatic deployment pipelines can be set up using github actions and by configuring `watchtower` on the server. Github actions can e.g. build and push the application to Docker Hub each time the master branch is updated. Watctower then periodically checks whether there are newer versions of the images available and pulls them from Docker Hub while restarting any affected containers.
+7. To get the first admin level user, create first a user through the app and promote this user as admin with following instructions. To access running mongo container use command:
+  ```docker exec -it <name of the mongo container, e.g. bacteria_db> bash``` 
+Open mongo shell
+```mongo```
+
+Switch to the correct database
+use <your database name>
+
+Update the record (replace <username> with the user you want to promote)
+db.users.update({'username' : '<username>'},{ $set: {'admin' : true}})
+
+8. Automatic deployment pipelines can be set up using GitHub actions and by configuring `watchtower` on the server. GitHub actions can e.g. build and push the application to Docker Hub each time the master branch is updated. Watchtower then periodically checks whether there are newer versions of the images available and pulls them from Docker Hub while restarting any affected containers.
 
 ### Without docker
 
