@@ -186,11 +186,15 @@ services:
     to start the necessary containers in the background.
 
 7. To get the first admin level user, create first a user through the app and promote this user as admin with following instructions. To access running mongo container use command:
-  ```docker exec -it <name of the mongo container, e.g. bacteria_db> bash``` 
+
+  ```docker exec -it <name of the mongo container, e.g. bacteria_db> bash```
+
 Open mongo shell
+
 ```mongo```
 
 Switch to the correct database
+
 use <your database name>
 
 Update the record (replace <username> with the user you want to promote)
