@@ -187,18 +187,18 @@ services:
 
 7. To get the first admin level user, create first a user through the app and promote this user as admin with following instructions. To access running mongo container use command:
 
-  ```docker exec -it <name of the mongo container, e.g. bacteria_db> bash```
+    ```docker exec -it <name of the mongo container, e.g. bacteria_db> bash```
 
-Open mongo shell
+    Open mongo shell
 
-```mongo```
+    ```mongo```
 
-Switch to the correct database
+    Switch to the correct database
 
-use <your database name>
+    ```use <your database name>```
 
-Update the record (replace <username> with the user you want to promote)
-db.users.update({'username' : '<username>'},{ $set: {'admin' : true}})
+   Update the record (replace <username> with the user you want to promote)
+   db.users.update({'username' : '<username>'},{ $set: {'admin' : true}})
 
 8. Automatic deployment pipelines can be set up using GitHub actions and by configuring `watchtower` on the server. GitHub actions can e.g. build and push the application to Docker Hub each time the master branch is updated. Watchtower then periodically checks whether there are newer versions of the images available and pulls them from Docker Hub while restarting any affected containers.
 
