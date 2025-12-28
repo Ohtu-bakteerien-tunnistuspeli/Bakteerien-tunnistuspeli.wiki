@@ -105,8 +105,6 @@ services:
       - <relative_path_to_your_image_folder_on_the_server>:/app/backend/images
     depends_on:
       - mongo
-    ports:
-      - 3001:3001
     environment:
       - PORT=3001
       - SECRET=<secret_string>
@@ -129,8 +127,6 @@ services:
     restart: unless-stopped
     volumes:
       - <relative_path_to_your_database_folder_on_the_server>:/data/db
-    ports:
-      - 27017:27017
     logging:
       driver: "json-file"
       options:
